@@ -18,7 +18,7 @@ END_PERIOD = None             # None = latest quarter filed
 
 # SEC requires a User-Agent with a real name + email on every request.
 # Each teammate should put their own here (or set the SEC_USER_AGENT env var).
-SEC_USER_AGENT = "UF FinTech Project your_name your_email@ufl.edu"
+SEC_USER_AGENT = "UF FinTech Project Gemma Davies gemmadavies@ufl.edu"
 
 RAW_DIR = "data/raw"
 CLEAN_DIR = "data/clean"
