@@ -1,0 +1,365 @@
+bank,period_end,metric,value,source_tag,form,filed
+JPM,2019-12-31,afs_securities,350699.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2021-02-23
+JPM,2020-03-31,afs_securities,399944.0,AvailableForSaleSecuritiesDebtSecurities,10-Q,2020-05-07
+JPM,2020-06-30,afs_securities,485883.0,AvailableForSaleSecuritiesDebtSecurities,10-Q,2020-08-03
+JPM,2020-09-30,afs_securities,389583.0,AvailableForSaleSecuritiesDebtSecurities,10-Q,2020-11-02
+JPM,2020-12-31,afs_securities,388178.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-K,2022-02-22
+JPM,2021-03-31,afs_securities,379942.0,AvailableForSaleSecuritiesDebtSecurities,10-Q,2021-05-04
+JPM,2021-06-30,afs_securities,232161.0,AvailableForSaleSecuritiesDebtSecurities,10-Q,2021-08-02
+JPM,2021-09-30,afs_securities,251590.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2021-11-02
+JPM,2021-12-31,afs_securities,308525.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-K,2023-02-21
+JPM,2022-03-31,afs_securities,312875.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2022-05-03
+JPM,2022-06-30,afs_securities,222069.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2022-08-03
+JPM,2022-09-30,afs_securities,188140.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2022-11-03
+JPM,2022-12-31,afs_securities,205857.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-K,2024-02-16
+JPM,2023-03-31,afs_securities,197248.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2023-05-03
+JPM,2023-06-30,afs_securities,203262.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2023-08-03
+JPM,2023-09-30,afs_securities,197119.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2023-11-01
+JPM,2023-12-31,afs_securities,201704.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-K,2025-02-14
+JPM,2024-03-31,afs_securities,236152.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2024-05-01
+JPM,2024-06-30,afs_securities,266252.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2024-08-02
+JPM,2024-09-30,afs_securities,334548.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2024-10-30
+JPM,2024-12-31,afs_securities,406852.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-K,2026-02-13
+JPM,2025-03-31,afs_securities,399363.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2025-05-01
+JPM,2025-06-30,afs_securities,485380.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2025-08-05
+JPM,2025-09-30,afs_securities,490499.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2025-11-04
+JPM,2025-12-31,afs_securities,507198.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2026-11-03
+JPM,2026-03-31,afs_securities,549037.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2026-05-01
+JPM,2026-06-30,afs_securities,536048.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2026-08-06
+JPM,2026-09-30,afs_securities,547191.0,DebtSecuritiesAvailableForSaleExcludingAccruedInterest,10-Q,2026-11-03
+JPM,2019-12-31,cash_and_due_from_banks,21704.0,CashAndDueFromBanks,10-K,2021-02-23
+JPM,2020-03-31,cash_and_due_from_banks,24001.0,CashAndDueFromBanks,10-Q,2020-05-07
+JPM,2020-06-30,cash_and_due_from_banks,20544.0,CashAndDueFromBanks,10-Q,2020-08-03
+JPM,2020-09-30,cash_and_due_from_banks,20816.0,CashAndDueFromBanks,10-Q,2020-11-02
+JPM,2020-12-31,cash_and_due_from_banks,24874.0,CashAndDueFromBanks,10-K,2022-02-22
+JPM,2021-03-31,cash_and_due_from_banks,25397.0,CashAndDueFromBanks,10-Q,2021-05-04
+JPM,2021-06-30,cash_and_due_from_banks,26592.0,CashAndDueFromBanks,10-Q,2021-08-02
+JPM,2021-09-30,cash_and_due_from_banks,25857.0,CashAndDueFromBanks,10-Q,2021-11-02
+JPM,2021-12-31,cash_and_due_from_banks,26438.0,CashAndDueFromBanks,10-K,2023-02-21
+JPM,2022-03-31,cash_and_due_from_banks,26165.0,CashAndDueFromBanks,10-Q,2022-05-03
+JPM,2022-06-30,cash_and_due_from_banks,27215.0,CashAndDueFromBanks,10-Q,2022-08-03
+JPM,2022-09-30,cash_and_due_from_banks,24654.0,CashAndDueFromBanks,10-Q,2022-11-03
+JPM,2022-12-31,cash_and_due_from_banks,27697.0,CashAndDueFromBanks,10-K,2024-02-16
+JPM,2023-03-31,cash_and_due_from_banks,25098.0,CashAndDueFromBanks,10-Q,2023-05-03
+JPM,2023-06-30,cash_and_due_from_banks,26064.0,CashAndDueFromBanks,10-Q,2023-08-03
+JPM,2023-09-30,cash_and_due_from_banks,24921.0,CashAndDueFromBanks,10-Q,2023-11-01
+JPM,2023-12-31,cash_and_due_from_banks,29066.0,CashAndDueFromBanks,10-K,2025-02-14
+JPM,2024-03-31,cash_and_due_from_banks,22750.0,CashAndDueFromBanks,10-Q,2024-05-01
+JPM,2024-06-30,cash_and_due_from_banks,27265.0,CashAndDueFromBanks,10-Q,2024-08-02
+JPM,2024-09-30,cash_and_due_from_banks,22896.0,CashAndDueFromBanks,10-Q,2024-10-30
+JPM,2024-12-31,cash_and_due_from_banks,23372.0,CashAndDueFromBanks,10-K,2026-02-13
+JPM,2025-03-31,cash_and_due_from_banks,22066.0,CashAndDueFromBanks,10-Q,2025-05-01
+JPM,2025-06-30,cash_and_due_from_banks,23759.0,CashAndDueFromBanks,10-Q,2025-08-05
+JPM,2025-09-30,cash_and_due_from_banks,21821.0,CashAndDueFromBanks,10-Q,2025-11-04
+JPM,2025-12-31,cash_and_due_from_banks,21742.0,CashAndDueFromBanks,10-Q,2026-11-03
+JPM,2026-03-31,cash_and_due_from_banks,22039.0,CashAndDueFromBanks,10-Q,2026-05-01
+JPM,2026-06-30,cash_and_due_from_banks,24720.0,CashAndDueFromBanks,10-Q,2026-08-06
+JPM,2026-09-30,cash_and_due_from_banks,21259.0,CashAndDueFromBanks,10-Q,2026-11-03
+JPM,2019-12-31,cash_total,263631.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2020-03-31,cash_total,367534.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2020-06-30,cash_total,493729.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2020-09-30,cash_total,487522.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2020-12-31,cash_total,527609.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2021-03-31,cash_total,711072.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2021-06-30,cash_total,705421.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2021-09-30,cash_total,759869.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2021-12-31,cash_total,740834.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2022-03-31,cash_total,754532.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2022-06-30,cash_total,669260.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2022-09-30,cash_total,644187.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2022-12-31,cash_total,567234.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2023-03-31,cash_total,546000.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2023-06-30,cash_total,495123.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2023-09-30,cash_total,511369.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2023-12-31,cash_total,624151.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2024-03-31,cash_total,562116.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2024-06-30,cash_total,530819.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2024-09-30,cash_total,434260.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2024-12-31,cash_total,469317.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2025-03-31,cash_total,425903.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2025-06-30,cash_total,420327.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2025-09-30,cash_total,303436.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2025-12-31,cash_total,343338.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2026-03-31,cash_total,312142.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2026-06-30,cash_total,309811.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2026-09-30,cash_total,326271.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+JPM,2019-12-31,deposits_with_banks,241927.0,InterestBearingDepositsInBanks,10-K,2021-02-23
+JPM,2020-03-31,deposits_with_banks,343533.0,InterestBearingDepositsInBanks,10-Q,2020-05-07
+JPM,2020-06-30,deposits_with_banks,473185.0,InterestBearingDepositsInBanks,10-Q,2020-08-03
+JPM,2020-09-30,deposits_with_banks,466706.0,InterestBearingDepositsInBanks,10-Q,2020-11-02
+JPM,2020-12-31,deposits_with_banks,502735.0,InterestBearingDepositsInBanks,10-K,2022-02-22
+JPM,2021-03-31,deposits_with_banks,685675.0,InterestBearingDepositsInBanks,10-Q,2021-05-04
+JPM,2021-06-30,deposits_with_banks,678829.0,InterestBearingDepositsInBanks,10-Q,2021-08-02
+JPM,2021-09-30,deposits_with_banks,734012.0,InterestBearingDepositsInBanks,10-Q,2021-11-02
+JPM,2021-12-31,deposits_with_banks,714396.0,InterestBearingDepositsInBanks,10-K,2023-02-21
+JPM,2022-03-31,deposits_with_banks,728367.0,InterestBearingDepositsInBanks,10-Q,2022-05-03
+JPM,2022-06-30,deposits_with_banks,642045.0,InterestBearingDepositsInBanks,10-Q,2022-08-03
+JPM,2022-09-30,deposits_with_banks,619533.0,InterestBearingDepositsInBanks,10-Q,2022-11-03
+JPM,2022-12-31,deposits_with_banks,539537.0,InterestBearingDepositsInBanks,10-K,2024-02-16
+JPM,2023-03-31,deposits_with_banks,520902.0,InterestBearingDepositsInBanks,10-Q,2023-05-03
+JPM,2023-06-30,deposits_with_banks,469059.0,InterestBearingDepositsInBanks,10-Q,2023-08-03
+JPM,2023-09-30,deposits_with_banks,486448.0,InterestBearingDepositsInBanks,10-Q,2023-11-01
+JPM,2023-12-31,deposits_with_banks,595085.0,InterestBearingDepositsInBanks,10-K,2025-02-14
+JPM,2024-03-31,deposits_with_banks,539366.0,InterestBearingDepositsInBanks,10-Q,2024-05-01
+JPM,2024-06-30,deposits_with_banks,503554.0,InterestBearingDepositsInBanks,10-Q,2024-08-02
+JPM,2024-09-30,deposits_with_banks,411364.0,InterestBearingDepositsInBanks,10-Q,2024-10-30
+JPM,2024-12-31,deposits_with_banks,445945.0,InterestBearingDepositsInBanks,10-K,2026-02-13
+JPM,2025-03-31,deposits_with_banks,403837.0,InterestBearingDepositsInBanks,10-Q,2025-05-01
+JPM,2025-06-30,deposits_with_banks,396568.0,InterestBearingDepositsInBanks,10-Q,2025-08-05
+JPM,2025-09-30,deposits_with_banks,281615.0,InterestBearingDepositsInBanks,10-Q,2025-11-04
+JPM,2025-12-31,deposits_with_banks,321596.0,InterestBearingDepositsInBanks,10-Q,2026-11-03
+JPM,2026-03-31,deposits_with_banks,290103.0,InterestBearingDepositsInBanks,10-Q,2026-05-01
+JPM,2026-06-30,deposits_with_banks,285091.0,InterestBearingDepositsInBanks,10-Q,2026-08-06
+JPM,2026-09-30,deposits_with_banks,305012.0,InterestBearingDepositsInBanks,10-Q,2026-11-03
+JPM,2019-12-31,htm_securities,47540.0,HeldToMaturitySecurities,10-K,2020-02-25
+JPM,2020-03-31,htm_securities,71219.0,HeldToMaturitySecurities,10-Q,2020-05-07
+JPM,2020-06-30,htm_securities,72931.0,HeldToMaturitySecurities,10-Q,2020-08-03
+JPM,2020-09-30,htm_securities,141673.0,HeldToMaturitySecurities,10-Q,2020-11-02
+JPM,2020-12-31,htm_securities,201821.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-K,2022-02-22
+JPM,2021-03-31,htm_securities,217546.0,HeldToMaturitySecurities,10-Q,2021-05-04
+JPM,2021-06-30,htm_securities,341560.0,HeldToMaturitySecurities,10-Q,2021-08-02
+JPM,2021-09-30,htm_securities,343542.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2021-11-02
+JPM,2021-12-31,htm_securities,363707.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-K,2023-02-21
+JPM,2022-03-31,htm_securities,366585.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2022-05-03
+JPM,2022-06-30,htm_securities,441649.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2022-08-03
+JPM,2022-09-30,htm_securities,430106.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2022-11-03
+JPM,2022-12-31,htm_securities,425305.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-K,2024-02-16
+JPM,2023-03-31,htm_securities,412827.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2023-05-03
+JPM,2023-06-30,htm_securities,408941.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2023-08-03
+JPM,2023-09-30,htm_securities,388261.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2023-11-01
+JPM,2023-12-31,htm_securities,369848.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-K,2025-02-14
+JPM,2024-03-31,htm_securities,334527.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2024-05-01
+JPM,2024-06-30,htm_securities,323746.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2024-08-02
+JPM,2024-09-30,htm_securities,299954.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2024-10-30
+JPM,2024-12-31,htm_securities,274468.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-K,2026-02-13
+JPM,2025-03-31,htm_securities,265084.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2025-05-01
+JPM,2025-06-30,htm_securities,260559.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2025-08-05
+JPM,2025-09-30,htm_securities,293446.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2025-11-04
+JPM,2025-12-31,htm_securities,270134.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2026-11-03
+JPM,2026-03-31,htm_securities,272142.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2026-05-01
+JPM,2026-06-30,htm_securities,268474.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2026-08-06
+JPM,2026-09-30,htm_securities,274564.0,DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss,10-Q,2026-11-03
+JPM,2019-12-31,interest_expense_deposits,1947.0,InterestExpenseDeposits,10-K (FY-9M),2022-02-22
+JPM,2020-03-31,interest_expense_deposits,1575.0,InterestExpenseDeposits,10-Q,2021-05-04
+JPM,2020-06-30,interest_expense_deposits,349.0,InterestExpenseDeposits,10-Q,2021-08-02
+JPM,2020-09-30,interest_expense_deposits,245.0,InterestExpenseDeposits,10-Q,2021-11-02
+JPM,2020-12-31,interest_expense_deposits,188.0,InterestExpenseDeposits,10-K (FY-9M),2023-02-21
+JPM,2021-03-31,interest_expense_deposits,146.0,InterestExpenseDeposits,10-Q,2022-05-03
+JPM,2021-06-30,interest_expense_deposits,132.0,InterestExpenseDeposits,10-Q,2022-08-03
+JPM,2021-09-30,interest_expense_deposits,126.0,InterestExpenseDeposits,10-Q,2022-11-03
+JPM,2021-12-31,interest_expense_deposits,127.0,InterestExpenseDeposits,10-K (FY-9M),2024-02-16
+JPM,2022-03-31,interest_expense_deposits,182.0,InterestExpenseDeposits,10-Q,2023-05-03
+JPM,2022-06-30,interest_expense_deposits,898.0,InterestExpenseDeposits,10-Q,2023-08-03
+JPM,2022-09-30,interest_expense_deposits,3159.0,InterestExpenseDeposits,10-Q,2023-11-01
+JPM,2022-12-31,interest_expense_deposits,5843.0,InterestExpenseDeposits,10-K (FY-9M),2025-02-14
+JPM,2023-03-31,interest_expense_deposits,7637.0,InterestExpenseDeposits,10-Q,2024-05-01
+JPM,2023-06-30,interest_expense_deposits,9591.0,InterestExpenseDeposits,10-Q,2024-08-02
+JPM,2023-09-30,interest_expense_deposits,10796.0,InterestExpenseDeposits,10-Q,2024-10-30
+JPM,2023-12-31,interest_expense_deposits,11992.0,InterestExpenseDeposits,10-K (FY-9M),2026-02-13
+JPM,2024-03-31,interest_expense_deposits,12234.0,InterestExpenseDeposits,10-Q,2025-05-01
+JPM,2024-06-30,interest_expense_deposits,12421.0,InterestExpenseDeposits,10-Q,2025-08-05
+JPM,2024-09-30,interest_expense_deposits,12914.0,InterestExpenseDeposits,10-Q,2025-11-04
+JPM,2024-12-31,interest_expense_deposits,11990.0,InterestExpenseDeposits,10-K (FY-9M),2026-02-13
+JPM,2025-03-31,interest_expense_deposits,11077.0,InterestExpenseDeposits,10-Q,2026-05-01
+JPM,2025-06-30,interest_expense_deposits,11401.0,InterestExpenseDeposits,10-Q,2026-08-06
+JPM,2025-09-30,interest_expense_deposits,11633.0,InterestExpenseDeposits,10-Q,2026-11-03
+JPM,2025-12-31,interest_expense_deposits,11001.0,InterestExpenseDeposits,10-K (FY-9M),2026-02-13
+JPM,2026-03-31,interest_expense_deposits,10284.0,InterestExpenseDeposits,10-Q,2026-05-01
+JPM,2026-06-30,interest_expense_deposits,10761.0,InterestExpenseDeposits,10-Q,2026-08-06
+JPM,2026-09-30,interest_expense_deposits,11398.0,InterestExpenseDeposits,10-Q,2026-11-03
+JPM,2019-12-31,net_interest_income,14166.0,InterestIncomeExpenseNet,10-K (FY-9M),2022-02-22
+JPM,2020-03-31,net_interest_income,14439.0,InterestIncomeExpenseNet,10-Q,2021-05-04
+JPM,2020-06-30,net_interest_income,13853.0,InterestIncomeExpenseNet,10-Q,2021-08-02
+JPM,2020-09-30,net_interest_income,13013.0,InterestIncomeExpenseNet,10-Q,2021-11-02
+JPM,2020-12-31,net_interest_income,13258.0,InterestIncomeExpenseNet,10-K (FY-9M),2023-02-21
+JPM,2021-03-31,net_interest_income,12889.0,InterestIncomeExpenseNet,10-Q,2022-05-03
+JPM,2021-06-30,net_interest_income,12741.0,InterestIncomeExpenseNet,10-Q,2022-08-03
+JPM,2021-09-30,net_interest_income,13080.0,InterestIncomeExpenseNet,10-Q,2022-11-03
+JPM,2021-12-31,net_interest_income,13601.0,InterestIncomeExpenseNet,10-K (FY-9M),2024-02-16
+JPM,2022-03-31,net_interest_income,13872.0,InterestIncomeExpenseNet,10-Q,2023-05-03
+JPM,2022-06-30,net_interest_income,15128.0,InterestIncomeExpenseNet,10-Q,2023-08-03
+JPM,2022-09-30,net_interest_income,17518.0,InterestIncomeExpenseNet,10-Q,2023-11-01
+JPM,2022-12-31,net_interest_income,20192.0,InterestIncomeExpenseNet,10-K (FY-9M),2025-02-14
+JPM,2023-03-31,net_interest_income,20711.0,InterestIncomeExpenseNet,10-Q,2024-05-01
+JPM,2023-06-30,net_interest_income,21779.0,InterestIncomeExpenseNet,10-Q,2024-08-02
+JPM,2023-09-30,net_interest_income,22726.0,InterestIncomeExpenseNet,10-Q,2024-10-30
+JPM,2023-12-31,net_interest_income,24051.0,InterestIncomeExpenseNet,10-K (FY-9M),2026-02-13
+JPM,2024-03-31,net_interest_income,23082.0,InterestIncomeExpenseNet,10-Q,2025-05-01
+JPM,2024-06-30,net_interest_income,22746.0,InterestIncomeExpenseNet,10-Q,2025-08-05
+JPM,2024-09-30,net_interest_income,23405.0,InterestIncomeExpenseNet,10-Q,2025-11-04
+JPM,2024-12-31,net_interest_income,23350.0,InterestIncomeExpenseNet,10-K (FY-9M),2026-02-13
+JPM,2025-03-31,net_interest_income,23273.0,InterestIncomeExpenseNet,10-Q,2026-05-01
+JPM,2025-06-30,net_interest_income,23209.0,InterestIncomeExpenseNet,10-Q,2026-08-06
+JPM,2025-09-30,net_interest_income,23966.0,InterestIncomeExpenseNet,10-Q,2026-11-03
+JPM,2025-12-31,net_interest_income,24995.0,InterestIncomeExpenseNet,10-K (FY-9M),2026-02-13
+JPM,2026-03-31,net_interest_income,25366.0,InterestIncomeExpenseNet,10-Q,2026-05-01
+JPM,2026-06-30,net_interest_income,25511.0,InterestIncomeExpenseNet,10-Q,2026-08-06
+JPM,2026-09-30,net_interest_income,27036.0,InterestIncomeExpenseNet,10-Q,2026-11-03
+JPM,2019-12-31,noninterest_expense,16246.0,NoninterestExpense,10-K (FY-9M),2022-02-22
+JPM,2020-03-31,noninterest_expense,16791.0,NoninterestExpense,10-Q,2021-05-04
+JPM,2020-06-30,noninterest_expense,16942.0,NoninterestExpense,10-Q,2021-08-02
+JPM,2020-09-30,noninterest_expense,16875.0,NoninterestExpense,10-Q,2021-11-02
+JPM,2020-12-31,noninterest_expense,16048.0,NoninterestExpense,10-K (FY-9M),2023-02-21
+JPM,2021-03-31,noninterest_expense,18725.0,NoninterestExpense,10-Q,2022-05-03
+JPM,2021-06-30,noninterest_expense,17667.0,NoninterestExpense,10-Q,2022-08-03
+JPM,2021-09-30,noninterest_expense,17063.0,NoninterestExpense,10-Q,2022-11-03
+JPM,2021-12-31,noninterest_expense,17888.0,NoninterestExpense,10-K (FY-9M),2024-02-16
+JPM,2022-03-31,noninterest_expense,19191.0,NoninterestExpense,10-Q,2023-05-03
+JPM,2022-06-30,noninterest_expense,18749.0,NoninterestExpense,10-Q,2023-08-03
+JPM,2022-09-30,noninterest_expense,19178.0,NoninterestExpense,10-Q,2023-11-01
+JPM,2022-12-31,noninterest_expense,19022.0,NoninterestExpense,10-K (FY-9M),2025-02-14
+JPM,2023-03-31,noninterest_expense,20107.0,NoninterestExpense,10-Q,2024-05-01
+JPM,2023-06-30,noninterest_expense,20822.0,NoninterestExpense,10-Q,2024-08-02
+JPM,2023-09-30,noninterest_expense,21757.0,NoninterestExpense,10-Q,2024-10-30
+JPM,2023-12-31,noninterest_expense,24486.0,NoninterestExpense,10-K (FY-9M),2026-02-13
+JPM,2024-03-31,noninterest_expense,22757.0,NoninterestExpense,10-Q,2025-05-01
+JPM,2024-06-30,noninterest_expense,23713.0,NoninterestExpense,10-Q,2025-08-05
+JPM,2024-09-30,noninterest_expense,22565.0,NoninterestExpense,10-Q,2025-11-04
+JPM,2024-12-31,noninterest_expense,22762.0,NoninterestExpense,10-K (FY-9M),2026-02-13
+JPM,2025-03-31,noninterest_expense,23597.0,NoninterestExpense,10-Q,2026-05-01
+JPM,2025-06-30,noninterest_expense,23779.0,NoninterestExpense,10-Q,2026-08-06
+JPM,2025-09-30,noninterest_expense,24281.0,NoninterestExpense,10-Q,2026-11-03
+JPM,2025-12-31,noninterest_expense,23983.0,NoninterestExpense,10-K (FY-9M),2026-02-13
+JPM,2026-03-31,noninterest_expense,26850.0,NoninterestExpense,10-Q,2026-05-01
+JPM,2026-06-30,noninterest_expense,27316.0,NoninterestExpense,10-Q,2026-08-06
+JPM,2026-09-30,noninterest_expense,27295.0,NoninterestExpense,10-Q,2026-11-03
+JPM,2019-12-31,noninterest_income,14393.0,NoninterestIncome,10-K (FY-9M),2022-02-22
+JPM,2020-03-31,noninterest_income,13847.0,NoninterestIncome,10-Q,2021-05-04
+JPM,2020-06-30,noninterest_income,19222.0,NoninterestIncome,10-Q,2021-08-02
+JPM,2020-09-30,noninterest_income,16242.0,NoninterestIncome,10-Q,2021-11-02
+JPM,2020-12-31,noninterest_income,16077.0,NoninterestIncome,10-K (FY-9M),2023-02-21
+JPM,2021-03-31,noninterest_income,19377.0,NoninterestIncome,10-Q,2022-05-03
+JPM,2021-06-30,noninterest_income,17738.0,NoninterestIncome,10-Q,2022-08-03
+JPM,2021-09-30,noninterest_income,16567.0,NoninterestIncome,10-Q,2022-11-03
+JPM,2021-12-31,noninterest_income,15656.0,NoninterestIncome,10-K (FY-9M),2024-02-16
+JPM,2022-03-31,noninterest_income,16845.0,NoninterestIncome,10-Q,2023-05-03
+JPM,2022-06-30,noninterest_income,15587.0,NoninterestIncome,10-Q,2023-08-03
+JPM,2022-09-30,noninterest_income,15198.0,NoninterestIncome,10-Q,2023-11-01
+JPM,2022-12-31,noninterest_income,14355.0,NoninterestIncome,10-K (FY-9M),2025-02-14
+JPM,2023-03-31,noninterest_income,17638.0,NoninterestIncome,10-Q,2024-05-01
+JPM,2023-06-30,noninterest_income,19528.0,NoninterestIncome,10-Q,2024-08-02
+JPM,2023-09-30,noninterest_income,17148.0,NoninterestIncome,10-Q,2024-10-30
+JPM,2023-12-31,noninterest_income,14523.0,NoninterestIncome,10-K (FY-9M),2026-02-13
+JPM,2024-03-31,noninterest_income,18852.0,NoninterestIncome,10-Q,2025-05-01
+JPM,2024-06-30,noninterest_income,27454.0,NoninterestIncome,10-Q,2025-08-05
+JPM,2024-09-30,noninterest_income,19249.0,NoninterestIncome,10-Q,2025-11-04
+JPM,2024-12-31,noninterest_income,19418.0,NoninterestIncome,10-K (FY-9M),2026-02-13
+JPM,2025-03-31,noninterest_income,22037.0,NoninterestIncome,10-Q,2026-05-01
+JPM,2025-06-30,noninterest_income,21703.0,NoninterestIncome,10-Q,2026-08-06
+JPM,2025-09-30,noninterest_income,22461.0,NoninterestIncome,10-Q,2026-11-03
+JPM,2025-12-31,noninterest_income,20803.0,NoninterestIncome,10-K (FY-9M),2026-02-13
+JPM,2026-03-31,noninterest_income,24470.0,NoninterestIncome,10-Q,2026-05-01
+JPM,2026-06-30,noninterest_income,31836.0,NoninterestIncome,10-Q,2026-08-06
+JPM,2026-09-30,noninterest_income,23136.0,NoninterestIncome,10-Q,2026-11-03
+JPM,2019-12-31,securities_total,398239.0,derived: afs_securities + htm_securities,,
+JPM,2020-03-31,securities_total,471163.0,derived: afs_securities + htm_securities,,
+JPM,2020-06-30,securities_total,558814.0,derived: afs_securities + htm_securities,,
+JPM,2020-09-30,securities_total,531256.0,derived: afs_securities + htm_securities,,
+JPM,2020-12-31,securities_total,589999.0,derived: afs_securities + htm_securities,,
+JPM,2021-03-31,securities_total,597488.0,derived: afs_securities + htm_securities,,
+JPM,2021-06-30,securities_total,573721.0,derived: afs_securities + htm_securities,,
+JPM,2021-09-30,securities_total,595132.0,derived: afs_securities + htm_securities,,
+JPM,2021-12-31,securities_total,672232.0,derived: afs_securities + htm_securities,,
+JPM,2022-03-31,securities_total,679460.0,derived: afs_securities + htm_securities,,
+JPM,2022-06-30,securities_total,663718.0,derived: afs_securities + htm_securities,,
+JPM,2022-09-30,securities_total,618246.0,derived: afs_securities + htm_securities,,
+JPM,2022-12-31,securities_total,631162.0,derived: afs_securities + htm_securities,,
+JPM,2023-03-31,securities_total,610075.0,derived: afs_securities + htm_securities,,
+JPM,2023-06-30,securities_total,612203.0,derived: afs_securities + htm_securities,,
+JPM,2023-09-30,securities_total,585380.0,derived: afs_securities + htm_securities,,
+JPM,2023-12-31,securities_total,571552.0,derived: afs_securities + htm_securities,,
+JPM,2024-03-31,securities_total,570679.0,derived: afs_securities + htm_securities,,
+JPM,2024-06-30,securities_total,589998.0,derived: afs_securities + htm_securities,,
+JPM,2024-09-30,securities_total,634502.0,derived: afs_securities + htm_securities,,
+JPM,2024-12-31,securities_total,681320.0,derived: afs_securities + htm_securities,,
+JPM,2025-03-31,securities_total,664447.0,derived: afs_securities + htm_securities,,
+JPM,2025-06-30,securities_total,745939.0,derived: afs_securities + htm_securities,,
+JPM,2025-09-30,securities_total,783945.0,derived: afs_securities + htm_securities,,
+JPM,2025-12-31,securities_total,777332.0,derived: afs_securities + htm_securities,,
+JPM,2026-03-31,securities_total,821179.0,derived: afs_securities + htm_securities,,
+JPM,2026-06-30,securities_total,804522.0,derived: afs_securities + htm_securities,,
+JPM,2026-09-30,securities_total,821755.0,derived: afs_securities + htm_securities,,
+JPM,2019-12-31,total_deposits,1562431.0,Deposits,10-K,2021-02-23
+JPM,2020-03-31,total_deposits,1836009.0,Deposits,10-Q,2020-05-07
+JPM,2020-06-30,total_deposits,1931029.0,Deposits,10-Q,2020-08-03
+JPM,2020-09-30,total_deposits,2001416.0,Deposits,10-Q,2020-11-02
+JPM,2020-12-31,total_deposits,2144257.0,Deposits,10-K,2022-02-22
+JPM,2021-03-31,total_deposits,2278112.0,Deposits,10-Q,2021-05-04
+JPM,2021-06-30,total_deposits,2305217.0,Deposits,10-Q,2021-08-02
+JPM,2021-09-30,total_deposits,2402353.0,Deposits,10-Q,2021-11-02
+JPM,2021-12-31,total_deposits,2462303.0,Deposits,10-K,2023-02-21
+JPM,2022-03-31,total_deposits,2561207.0,Deposits,10-Q,2022-05-03
+JPM,2022-06-30,total_deposits,2471544.0,Deposits,10-Q,2022-08-03
+JPM,2022-09-30,total_deposits,2408615.0,Deposits,10-Q,2022-11-03
+JPM,2022-12-31,total_deposits,2340179.0,Deposits,10-K,2024-02-16
+JPM,2023-03-31,total_deposits,2377253.0,Deposits,10-Q,2023-05-03
+JPM,2023-06-30,total_deposits,2398962.0,Deposits,10-Q,2023-08-03
+JPM,2023-09-30,total_deposits,2379526.0,Deposits,10-Q,2023-11-01
+JPM,2023-12-31,total_deposits,2400688.0,Deposits,10-K,2025-02-14
+JPM,2024-03-31,total_deposits,2428409.0,Deposits,10-Q,2024-05-01
+JPM,2024-06-30,total_deposits,2396530.0,Deposits,10-Q,2024-08-02
+JPM,2024-09-30,total_deposits,2430772.0,Deposits,10-Q,2024-10-30
+JPM,2024-12-31,total_deposits,2406032.0,Deposits,10-K,2026-02-13
+JPM,2025-03-31,total_deposits,2495877.0,Deposits,10-Q,2025-05-01
+JPM,2025-06-30,total_deposits,2562380.0,Deposits,10-Q,2025-08-05
+JPM,2025-09-30,total_deposits,2548476.0,Deposits,10-Q,2025-11-04
+JPM,2025-12-31,total_deposits,2559320.0,Deposits,10-Q,2026-11-03
+JPM,2026-03-31,total_deposits,2675520.0,Deposits,10-Q,2026-05-01
+JPM,2026-06-30,total_deposits,2713700.0,Deposits,10-Q,2026-08-06
+JPM,2026-09-30,total_deposits,2780793.0,Deposits,10-Q,2026-11-03
+JPM,2019-12-31,total_interest_expense,5761.0,InterestExpense,10-K (FY-9M),2022-02-22
+JPM,2020-03-31,total_interest_expense,4722.0,InterestExpense,10-Q,2021-05-04
+JPM,2020-06-30,total_interest_expense,2259.0,InterestExpense,10-Q,2021-08-02
+JPM,2020-09-30,total_interest_expense,1687.0,InterestExpense,10-Q,2021-11-02
+JPM,2020-12-31,total_interest_expense,1292.0,InterestExpense,10-K (FY-9M),2023-02-21
+JPM,2021-03-31,total_interest_expense,1382.0,InterestExpense,10-Q,2022-05-03
+JPM,2021-06-30,total_interest_expense,1353.0,InterestExpense,10-Q,2022-08-03
+JPM,2021-09-30,total_interest_expense,1400.0,InterestExpense,10-Q,2022-11-03
+JPM,2021-12-31,total_interest_expense,1418.0,InterestExpense,10-K (FY-9M),2024-02-16
+JPM,2022-03-31,total_interest_expense,1624.0,InterestExpense,10-Q,2023-05-03
+JPM,2022-06-30,total_interest_expense,3518.0,InterestExpense,10-Q,2023-08-03
+JPM,2022-09-30,total_interest_expense,8093.0,InterestExpense,10-Q,2023-11-01
+JPM,2022-12-31,total_interest_expense,12862.0,InterestExpense,10-K (FY-9M),2024-02-16
+JPM,2023-03-31,total_interest_expense,16293.0,InterestExpense,10-Q,2024-05-01
+JPM,2023-06-30,total_interest_expense,19865.0,InterestExpenseOperating,10-Q,2024-08-02
+JPM,2023-09-30,total_interest_expense,21830.0,InterestExpenseOperating,10-Q,2024-10-30
+JPM,2023-12-31,total_interest_expense,23333.0,InterestExpense,10-K (FY-9M),2024-02-16
+JPM,2024-03-31,total_interest_expense,24356.0,InterestExpenseOperating,10-Q,2025-05-01
+JPM,2024-06-30,total_interest_expense,25767.0,InterestExpenseOperating,10-Q,2025-08-05
+JPM,2024-09-30,total_interest_expense,27011.0,InterestExpenseOperating,10-Q,2025-11-04
+JPM,2024-12-31,total_interest_expense,24216.0,InterestExpenseOperating,10-K (FY-9M),2026-02-13
+JPM,2025-03-31,total_interest_expense,23580.0,InterestExpenseOperating,10-Q,2026-05-01
+JPM,2025-06-30,total_interest_expense,25032.0,InterestExpenseOperating,10-Q,2026-08-06
+JPM,2025-09-30,total_interest_expense,25473.0,InterestExpenseOperating,10-Q,2026-11-03
+JPM,2025-12-31,total_interest_expense,23813.0,InterestExpenseOperating,10-K (FY-9M),2026-02-13
+JPM,2026-03-31,total_interest_expense,23825.0,InterestExpenseOperating,10-Q,2026-05-01
+JPM,2026-06-30,total_interest_expense,25113.0,InterestExpenseOperating,10-Q,2026-08-06
+JPM,2026-09-30,total_interest_expense,26020.0,InterestExpenseOperating,10-Q,2026-11-03
+JPM,2019-12-31,total_loans,945601.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-K,2022-02-22
+JPM,2020-03-31,total_loans,1003089.0,NotesReceivableGross,10-Q,2021-05-04
+JPM,2020-06-30,total_loans,965448.0,NotesReceivableGross,10-Q,2021-08-02
+JPM,2020-09-30,total_loans,945537.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2021-11-02
+JPM,2020-12-31,total_loans,960506.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-K,2023-02-21
+JPM,2021-03-31,total_loans,948642.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2022-05-03
+JPM,2021-06-30,total_loans,963665.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2022-08-03
+JPM,2021-09-30,total_loans,974260.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2022-11-03
+JPM,2021-12-31,total_loans,1010206.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-K,2024-02-16
+JPM,2022-03-31,total_loans,1018397.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2023-05-03
+JPM,2022-06-30,total_loans,1052390.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2023-08-03
+JPM,2022-09-30,total_loans,1068073.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2023-11-01
+JPM,2022-12-31,total_loans,1089598.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-K,2025-02-14
+JPM,2023-03-31,total_loans,1084850.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2024-05-01
+JPM,2023-06-30,total_loans,1255688.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2024-08-02
+JPM,2023-09-30,total_loans,1265941.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2024-10-30
+JPM,2023-12-31,total_loans,1280870.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-K,2026-02-13
+JPM,2024-03-31,total_loans,1264093.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2025-05-01
+JPM,2024-06-30,total_loans,1273047.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2025-08-05
+JPM,2024-09-30,total_loans,1285370.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2025-11-04
+JPM,2024-12-31,total_loans,1299590.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-K,2026-02-13
+JPM,2025-03-31,total_loans,1300990.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2026-05-01
+JPM,2025-06-30,total_loans,1345473.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2026-08-06
+JPM,2025-09-30,total_loans,1369785.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2026-11-03
+JPM,2025-12-31,total_loans,1408905.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2026-11-03
+JPM,2026-03-31,total_loans,1425236.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2026-05-01
+JPM,2026-06-30,total_loans,1463808.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2026-08-06
+JPM,2026-09-30,total_loans,1497159.0,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,10-Q,2026-11-03
