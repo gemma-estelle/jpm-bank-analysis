@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets / local settings
+.env
+
+# Raw SEC downloads are large and re-creatable: run pipeline/pull_sec.py
+data/raw/*.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

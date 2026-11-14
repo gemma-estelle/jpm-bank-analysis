@@ -1,0 +1,89 @@
+# JPM Rate-Cycle Analysis — UF FinTech Track
+
+How did JPMorgan Chase perform as rate expectations shifted, compared with its peers? We build Python models on public SEC filings covering **deposit pricing, liquidity and strategic execution**. A later phase will compare these models with AI agents.
+
+**Team**
+- Finance/FP&A + Strategy: _names_
+- Commercial / Corporate & Investment Bank: _names_
+
+---
+
+## Banks
+
+| Ticker | Bank | SEC CIK | Group |
+|---|---|---|---|
+| **JPM** | JPMorgan Chase & Co. | 0000019617 | Anchor |
+| BAC | Bank of America Corp. | 0000070858 | Money-center peer |
+| C | Citigroup Inc. | 0000831001 | Money-center peer |
+| WFC | Wells Fargo & Company | 0000072971 | Money-center peer |
+| USB | U.S. Bancorp | 0000036104 | Regional contrast |
+| PNC | PNC Financial Services Group | 0000713676 | Regional contrast |
+| GS | Goldman Sachs Group, Inc. | 0000886982 | CIB peer |
+| MS | Morgan Stanley | 0000895421 | CIB peer |
+
+The list of banks lives in `pipeline/config.py`. To add or drop a bank, edit it there.
+
+## Date range
+
+**2019 Q4 → latest quarter filed**, quarterly. This window covers three periods:
+1. Pre-hike baseline (near-zero rates, 2019–2021)
+2. Fed hiking cycle (2022–2023)
+3. Rate cuts (2024 onward)
+
+## Data source
+
+We use the [SEC EDGAR XBRL API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) (`companyfacts` endpoint). It's free and needs no API key, but SEC requires a User-Agent with your name and email on every request. If the SEC API gets blocked, the backup is FMP's free tier.
+
+---
+
+## Repo layout
+
+```
+data/
+  raw/          SEC downloads, untouched (git-ignored; re-create with pull_sec.py)
+  clean/        bank_financials.csv  (bank, period_end, metric, value)
+                jpm_guidance.csv     (JPM guidance vs. actuals)
+pipeline/       config.py, pull_sec.py, clean.py
+models/
+  fpa_strategy/     FP&A + Strategy sub-team models
+  commercial_cib/   Commercial / CIB sub-team models
+outputs/        charts and tables for the presentations
+docs/           metric_dictionary.md (formulas for every metric)
+```
+
+## How to run
+
+```bash
+# 1. Set up (one time)
+git clone <repo-url>
+cd jpm-bank-analysis
+pip install -r requirements.txt
+
+# 2. Put your own name + email in pipeline/config.py  (SEC_USER_AGENT)
+
+# 3. Pull raw SEC data
+python pipeline/pull_sec.py --ticker JPM     # one bank
+python pipeline/pull_sec.py --all            # every bank in config
+
+# 4. Clean into the shared table  (coming in Phase 2)
+python pipeline/clean.py
+```
+
+## Shared data contract
+
+Every model reads from `data/clean/bank_financials.csv`:
+
+| Column | Example | Notes |
+|---|---|---|
+| `bank` | JPM | Ticker |
+| `period_end` | 2024-03-31 | Quarter-end date |
+| `metric` | total_deposits | Names are defined in `docs/metric_dictionary.md` |
+| `value` | 1234.5 | USD millions (example value only) |
+
+Don't edit this file by hand. Change `pipeline/clean.py` and rerun it.
+
+## Working together
+
+- Pull before you start: `git pull`
+- Keep your work in your sub-team's `models/` folder
+- Commit small and often, with clear messages (e.g. `add deposit beta chart`)
