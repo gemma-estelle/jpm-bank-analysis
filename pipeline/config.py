@@ -13,9 +13,7 @@ BANKS = {
 START_PERIOD = "2021-03-31"   # 2021 Q1: rates near zero
 END_PERIOD = "2026-09-30"     # 2026 Q3: latest quarter banks have reported
 
-# SEC requires a User-Agent with a real name + email on every request.
-# Each teammate should put their own here (or set the SEC_USER_AGENT env var).
-SEC_USER_AGENT = "UF FinTech Project Gemma Davies gemmadavies@ufl.edu"
+# Your SEC name + email now lives in the git-ignored .env file (SEC_USER_AGENT=...), see pull_sec.py
 
 RAW_DIR = "data/raw"
 CLEAN_DIR = "data/clean"

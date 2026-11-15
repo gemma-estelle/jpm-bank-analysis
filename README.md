@@ -57,7 +57,9 @@ git clone <repo-url>
 cd jpm-bank-analysis
 pip install -r requirements.txt
 
-# 2. Put your own name + email in pipeline/config.py  (SEC_USER_AGENT)
+# 2. Create a .env file at the repo root (git-ignored, never pushed) with:
+#      SEC_USER_AGENT=First Last your_email@ufl.edu
+#      FRED_API_KEY=your_32_character_fred_key
 
 # 3. Pull raw SEC data
 python pipeline/pull_sec.py --ticker JPM     # one bank
