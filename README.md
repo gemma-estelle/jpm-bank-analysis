@@ -75,6 +75,17 @@ python pipeline/metrics.py                   # -> data/clean/bank_ratios.csv
 
 Every metric and ratio is defined in [`docs/metric_dictionary.md`](docs/metric_dictionary.md).
 
+## JPM guidance table (Strategy model input)
+
+```bash
+python pipeline/guidance.py                  # -> data/clean/jpm_guidance.csv
+```
+
+- `data/manual/jpm_guidance_raw.csv` has every full-year guidance number JPM gave (2022–2026): NII, NII ex-Markets, adjusted expense, and the 17% ROTCE target. There's one row per update, each with its event, date and source link.
+- `data/manual/jpm_actuals_manual.csv` holds actuals that aren't in SEC XBRL data (NII ex-Markets, adjusted expense, ROTCE). Total NII actuals come from `bank_financials.csv`.
+- Rows marked `verified = check` need confirming against JPM's own earnings deck.
+- **To add a new update**, append a row to `jpm_guidance_raw.csv` and rerun.
+
 ## Shared data contract
 
 Every model reads from `data/clean/bank_financials.csv`:

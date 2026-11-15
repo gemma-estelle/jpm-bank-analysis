@@ -1,0 +1,7 @@
+fiscal_year,metric,actual_value,source_url,notes
+2024,adjusted_expense,91.1,https://www.barchart.com/story/news/30456907/jpms-q4-earnings-beat-on-solid-ib-trading-nii-down-on-lower-rates,JPM-reported 2024 adjusted expense
+2025,nii_ex_markets,92.6,https://fintool.com/news/jpmorgan-investor-day-nii-guidance-raised,JPM-reported 2025 NII ex-Markets
+2022,rotce_target_pct,18,https://www.sec.gov/Archives/edgar/data/19617/000001961724000404/investordaypresentation.htm,"ROTCE actual, from 2024 Investor Day slide"
+2023,rotce_target_pct,21,https://www.sec.gov/Archives/edgar/data/19617/000001961724000404/investordaypresentation.htm,"ROTCE actual, from 2024 Investor Day slide"
+2024,rotce_target_pct,22,https://quartr.com/events/jpmorgan-chase-co-jpm-q4-2024_3sENhCm7,ROTCE actual
+2025,rotce_target_pct,20,https://www.theasianbanker.com/updates-and-articles/jpmorgan-chase-posts-57b-profit-in-2025-plans-105b-spend-as-rate-tailwinds-fade,ROTCE actual
