@@ -18,7 +18,7 @@ The code that does the math is in `pipeline/metrics.py`. **If you change a formu
 | Periods | Calendar quarters; `period_end` is the quarter-end date |
 | Flows vs. balances | Income-statement items are **3-month** amounts. Balance-sheet items are **quarter-end** values |
 | Q4 | Q4 flow = full-year 10-K amount − (Q1 + Q2 + Q3) |
-| Average balance | `avg(X)` = (prior quarter-end X + this quarter-end X) ÷ 2. So the first quarter in the data has no average |
+| Average balance | `avg(X)` = (prior quarter-end X + this quarter-end X) ÷ 2. So 2021 Q1, the first quarter in the data, has no average (and no cost of deposits). Year-over-year growth starts in 2022 Q1 |
 | Annualizing | Quarterly flow × 4 |
 | Restatements | If a period was filed more than once, the most recent filing wins |
 

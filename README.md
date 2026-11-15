@@ -18,16 +18,15 @@ How did JPMorgan Chase perform as rate expectations shifted, compared with its p
 | PNC | PNC Financial Services Group | 0000713676 | Super-regional peer |
 | TFC | Truist Financial Corp. | 0000092230 | Super-regional peer |
 
-Truist was formed by the BB&T-SunTrust merger, which closed in December 2019, so its 2019 Q4 figures are the first full quarter-end after the merger.
-
 The list of banks lives in `pipeline/config.py`. To add or drop a bank, edit it there.
 
 ## Date range
 
-**2019 Q4 → latest quarter filed**, quarterly. This window covers three periods:
-1. Pre-hike baseline (near-zero rates, 2019–2021)
-2. Fed hiking cycle (2022–2023)
-3. Rate cuts (2024 onward)
+**2021 Q1 → 2026 Q3**, quarterly. That covers one full rate cycle:
+1. Rates near zero (2021)
+2. Fast hikes (2022–2023)
+3. A long hold at the peak (mid-2023 to mid-2024)
+4. Cuts (late 2024 onward)
 
 ## Data source
 

@@ -10,8 +10,8 @@ BANKS = {
 }
 
 # Analysis window: pre-hike baseline -> 2022-23 hikes -> 2024+ cuts
-START_PERIOD = "2019-12-31"   # 2019 Q4
-END_PERIOD = None             # None = latest quarter filed
+START_PERIOD = "2021-03-31"   # 2021 Q1: rates near zero
+END_PERIOD = "2026-09-30"     # 2026 Q3: latest quarter banks have reported
 
 # SEC requires a User-Agent with a real name + email on every request.
 # Each teammate should put their own here (or set the SEC_USER_AGENT env var).
