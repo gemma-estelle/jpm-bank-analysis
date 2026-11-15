@@ -39,7 +39,8 @@ def beta(cost: pd.Series, ff: pd.Series, base: str, end: str | None = None) -> p
 
 
 def bank_ratios(w: pd.DataFrame, ff: pd.Series | None,
-                hiking_base: str = HIKING_BASE, easing_base: str = EASING_BASE) -> dict:
+                hiking_base: str = HIKING_BASE, easing_base: str = EASING_BASE,
+                dgs2: pd.Series | None = None) -> dict:
     """w: one bank, index = period_end, columns = metrics (USD millions)."""
     r = {}
     revenue = w["net_interest_income"] + w["noninterest_income"]
@@ -57,16 +58,22 @@ def bank_ratios(w: pd.DataFrame, ff: pd.Series | None,
         cost = r["cost_of_deposits"][0]
         r["deposit_beta_hiking"] = (beta(cost, ff, hiking_base, easing_base), "ratio")
         r["deposit_beta_easing"] = (beta(cost, ff, easing_base), "ratio")
+    if dgs2 is not None:  # same cycles, measured against the 2-year Treasury (market expectations)
+        cost = r["cost_of_deposits"][0]
+        r["deposit_beta_hiking_2y"] = (beta(cost, dgs2, hiking_base, easing_base), "ratio")
+        r["deposit_beta_easing_2y"] = (beta(cost, dgs2, easing_base), "ratio")
     return r
 
 
 def main():
     fin = pd.read_csv(os.path.join(CLEAN_DIR, "bank_financials.csv"))
     rates_path = os.path.join(CLEAN_DIR, "rates.csv")
-    ff, hiking_base, easing_base = None, HIKING_BASE, EASING_BASE
+    ff, dgs2, hiking_base, easing_base = None, None, HIKING_BASE, EASING_BASE
     if os.path.exists(rates_path):
         rates = pd.read_csv(rates_path)
         ff = rates.set_index("period_end")["fed_funds"]
+        if "dgs2" in rates:
+            dgs2 = rates.set_index("period_end")["dgs2"]
         if "phase" in rates:  # beta measured from the last near_zero / last hold quarter
             hiking_base = rates.loc[rates.phase == "near_zero", "period_end"].max()
             easing_base = rates.loc[rates.phase == "hold", "period_end"].max()
@@ -76,7 +83,7 @@ def main():
     rows = []
     for bank, g in fin.groupby("bank"):
         w = g.pivot_table(index="period_end", columns="metric", values="value").sort_index()
-        for metric, (series, unit) in bank_ratios(w, ff, hiking_base, easing_base).items():
+        for metric, (series, unit) in bank_ratios(w, ff, hiking_base, easing_base, dgs2).items():
             for period, val in series.dropna().items():
                 rows.append(dict(bank=bank, period_end=period, metric=metric, value=round(val, 3), unit=unit))
 

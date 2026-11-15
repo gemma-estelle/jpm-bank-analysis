@@ -64,6 +64,12 @@ How much of the Fed's rate change the bank passed on to depositors, measured *cu
 
 A beta of 0.30 means the bank passed through 30% of the Fed's move. In a hiking cycle, a lower beta is better for NII. Values are only shown once Fed funds has moved at least 50bp from the base, because smaller moves make the ratio swing wildly. Fed funds is the quarterly average of FRED series FEDFUNDS.
 
+**Deposit beta vs. the 2-year Treasury** (`deposit_beta_hiking_2y`, `deposit_beta_easing_2y`, ratio)
+```
+deposit_beta_2y = (cost_of_deposits_t − cost_of_deposits_base) ÷ (dgs2_t − dgs2_base)
+```
+Same cycles and base quarters, measured against the 2-year Treasury yield (FRED series DGS2, quarterly average), which reflects where markets expect rates to go. Compare it with the Fed funds beta to see whether banks priced deposits off the Fed's actual moves or off expectations. The easing version is noisy: the 2-year rose again during 2026, so some quarters move less than 50bp from the base and are left blank.
+
 **Deposit interest share** (`deposit_interest_share`, %)
 ```
 deposit_interest_share = interest_expense_deposits ÷ total_interest_expense × 100

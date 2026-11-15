@@ -104,3 +104,23 @@ Don't edit this file by hand. Change `pipeline/clean.py` and rerun it.
 - Pull before you start: `git pull`
 - Keep your work in your sub-team's `models/` folder
 - Commit small and often, with clear messages (e.g. `add deposit beta chart`)
+
+## Models (Phase 2)
+
+Each model is one file in `models/fpa_strategy/` or `models/commercial_cib/`, built the same way so an AI agent can call it later:
+
+- `SPEC`: a plain-language description of the model, its params (with defaults) and what it returns
+- `run(params) -> {"table": [...], "chart": path, "takeaways": [...]}`
+- Data comes only through `pipeline/load.py`; models never read or change `data/` files themselves
+
+| Model | File | Owner |
+|---|---|---|
+| Budget variance | `models/fpa_strategy/budget_variance.py` | Tarini |
+| Strategy scorecard | `models/fpa_strategy/strategy_scorecard.py` | Gemma |
+| Deposit pricing | `models/commercial_cib/deposit_pricing.py` | Anvita |
+| Liquidity forecast | `models/commercial_cib/liquidity_forecast.py` | Sasha |
+
+```bash
+python3 -m models          # lists every model and runs each with its defaults
+```
+
