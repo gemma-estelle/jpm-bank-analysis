@@ -65,9 +65,15 @@ pip install -r requirements.txt
 python pipeline/pull_sec.py --ticker JPM     # one bank
 python pipeline/pull_sec.py --all            # every bank in config
 
-# 4. Clean into the shared table  (coming in Phase 2)
-python pipeline/clean.py
+# 4. Clean into the shared table
+python pipeline/clean.py --ticker JPM        # or --all
+
+# 5. Fed funds rate (for deposit beta) + ratios
+python pipeline/pull_rates.py
+python pipeline/metrics.py                   # -> data/clean/bank_ratios.csv
 ```
+
+Every metric and ratio is defined in [`docs/metric_dictionary.md`](docs/metric_dictionary.md).
 
 ## Shared data contract
 

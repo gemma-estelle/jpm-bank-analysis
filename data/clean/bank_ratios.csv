@@ -1,0 +1,232 @@
+bank,period_end,metric,value,unit
+JPM,2020-03-31,cost_of_deposits,0.371,% annualized
+JPM,2020-06-30,cost_of_deposits,0.074,% annualized
+JPM,2020-09-30,cost_of_deposits,0.05,% annualized
+JPM,2020-12-31,cost_of_deposits,0.036,% annualized
+JPM,2021-03-31,cost_of_deposits,0.026,% annualized
+JPM,2021-06-30,cost_of_deposits,0.023,% annualized
+JPM,2021-09-30,cost_of_deposits,0.021,% annualized
+JPM,2021-12-31,cost_of_deposits,0.021,% annualized
+JPM,2022-03-31,cost_of_deposits,0.029,% annualized
+JPM,2022-06-30,cost_of_deposits,0.143,% annualized
+JPM,2022-09-30,cost_of_deposits,0.518,% annualized
+JPM,2022-12-31,cost_of_deposits,0.984,% annualized
+JPM,2023-03-31,cost_of_deposits,1.295,% annualized
+JPM,2023-06-30,cost_of_deposits,1.606,% annualized
+JPM,2023-09-30,cost_of_deposits,1.807,% annualized
+JPM,2023-12-31,cost_of_deposits,2.007,% annualized
+JPM,2024-03-31,cost_of_deposits,2.027,% annualized
+JPM,2024-06-30,cost_of_deposits,2.059,% annualized
+JPM,2024-09-30,cost_of_deposits,2.14,% annualized
+JPM,2024-12-31,cost_of_deposits,1.983,% annualized
+JPM,2025-03-31,cost_of_deposits,1.808,% annualized
+JPM,2025-06-30,cost_of_deposits,1.803,% annualized
+JPM,2025-09-30,cost_of_deposits,1.821,% annualized
+JPM,2025-12-31,cost_of_deposits,1.723,% annualized
+JPM,2026-03-31,cost_of_deposits,1.572,% annualized
+JPM,2026-06-30,cost_of_deposits,1.597,% annualized
+JPM,2026-09-30,cost_of_deposits,1.66,% annualized
+JPM,2024-12-31,deposit_beta_easing,0.112,ratio
+JPM,2025-03-31,deposit_beta_easing,0.252,ratio
+JPM,2025-06-30,deposit_beta_easing,0.256,ratio
+JPM,2025-09-30,deposit_beta_easing,0.23,ratio
+JPM,2025-12-31,deposit_beta_easing,0.235,ratio
+JPM,2026-03-31,deposit_beta_easing,0.289,ratio
+JPM,2026-06-30,deposit_beta_easing,0.272,ratio
+JPM,2026-09-30,deposit_beta_easing,0.241,ratio
+JPM,2022-06-30,deposit_beta_hiking,0.177,ratio
+JPM,2022-09-30,deposit_beta_hiking,0.236,ratio
+JPM,2022-12-31,deposit_beta_hiking,0.27,ratio
+JPM,2023-03-31,deposit_beta_hiking,0.287,ratio
+JPM,2023-06-30,deposit_beta_hiking,0.323,ratio
+JPM,2023-09-30,deposit_beta_hiking,0.345,ratio
+JPM,2023-12-31,deposit_beta_hiking,0.378,ratio
+JPM,2024-03-31,deposit_beta_hiking,0.382,ratio
+JPM,2024-06-30,deposit_beta_hiking,0.388,ratio
+JPM,2020-12-31,deposit_growth_yoy,37.239,%
+JPM,2021-03-31,deposit_growth_yoy,24.08,%
+JPM,2021-06-30,deposit_growth_yoy,19.378,%
+JPM,2021-09-30,deposit_growth_yoy,20.033,%
+JPM,2021-12-31,deposit_growth_yoy,14.832,%
+JPM,2022-03-31,deposit_growth_yoy,12.427,%
+JPM,2022-06-30,deposit_growth_yoy,7.215,%
+JPM,2022-09-30,deposit_growth_yoy,0.261,%
+JPM,2022-12-31,deposit_growth_yoy,-4.96,%
+JPM,2023-03-31,deposit_growth_yoy,-7.182,%
+JPM,2023-06-30,deposit_growth_yoy,-2.937,%
+JPM,2023-09-30,deposit_growth_yoy,-1.208,%
+JPM,2023-12-31,deposit_growth_yoy,2.586,%
+JPM,2024-03-31,deposit_growth_yoy,2.152,%
+JPM,2024-06-30,deposit_growth_yoy,-0.101,%
+JPM,2024-09-30,deposit_growth_yoy,2.154,%
+JPM,2024-12-31,deposit_growth_yoy,0.223,%
+JPM,2025-03-31,deposit_growth_yoy,2.778,%
+JPM,2025-06-30,deposit_growth_yoy,6.92,%
+JPM,2025-09-30,deposit_growth_yoy,4.842,%
+JPM,2025-12-31,deposit_growth_yoy,6.371,%
+JPM,2026-03-31,deposit_growth_yoy,7.198,%
+JPM,2026-06-30,deposit_growth_yoy,5.905,%
+JPM,2026-09-30,deposit_growth_yoy,9.116,%
+JPM,2019-12-31,deposit_interest_share,33.796,%
+JPM,2020-03-31,deposit_interest_share,33.355,%
+JPM,2020-06-30,deposit_interest_share,15.449,%
+JPM,2020-09-30,deposit_interest_share,14.523,%
+JPM,2020-12-31,deposit_interest_share,14.551,%
+JPM,2021-03-31,deposit_interest_share,10.564,%
+JPM,2021-06-30,deposit_interest_share,9.756,%
+JPM,2021-09-30,deposit_interest_share,9.0,%
+JPM,2021-12-31,deposit_interest_share,8.956,%
+JPM,2022-03-31,deposit_interest_share,11.207,%
+JPM,2022-06-30,deposit_interest_share,25.526,%
+JPM,2022-09-30,deposit_interest_share,39.034,%
+JPM,2022-12-31,deposit_interest_share,45.428,%
+JPM,2023-03-31,deposit_interest_share,46.873,%
+JPM,2023-06-30,deposit_interest_share,48.281,%
+JPM,2023-09-30,deposit_interest_share,49.455,%
+JPM,2023-12-31,deposit_interest_share,51.395,%
+JPM,2024-03-31,deposit_interest_share,50.23,%
+JPM,2024-06-30,deposit_interest_share,48.205,%
+JPM,2024-09-30,deposit_interest_share,47.81,%
+JPM,2024-12-31,deposit_interest_share,49.513,%
+JPM,2025-03-31,deposit_interest_share,46.976,%
+JPM,2025-06-30,deposit_interest_share,45.546,%
+JPM,2025-09-30,deposit_interest_share,45.668,%
+JPM,2025-12-31,deposit_interest_share,46.197,%
+JPM,2026-03-31,deposit_interest_share,43.165,%
+JPM,2026-06-30,deposit_interest_share,42.85,%
+JPM,2026-09-30,deposit_interest_share,43.805,%
+JPM,2019-12-31,efficiency_ratio,56.886,%
+JPM,2020-03-31,efficiency_ratio,59.362,%
+JPM,2020-06-30,efficiency_ratio,51.223,%
+JPM,2020-09-30,efficiency_ratio,57.682,%
+JPM,2020-12-31,efficiency_ratio,54.706,%
+JPM,2021-03-31,efficiency_ratio,58.033,%
+JPM,2021-06-30,efficiency_ratio,57.965,%
+JPM,2021-09-30,efficiency_ratio,57.554,%
+JPM,2021-12-31,efficiency_ratio,61.141,%
+JPM,2022-03-31,efficiency_ratio,62.477,%
+JPM,2022-06-30,efficiency_ratio,61.042,%
+JPM,2022-09-30,efficiency_ratio,58.62,%
+JPM,2022-12-31,efficiency_ratio,55.061,%
+JPM,2023-03-31,efficiency_ratio,52.432,%
+JPM,2023-06-30,efficiency_ratio,50.408,%
+JPM,2023-09-30,efficiency_ratio,54.564,%
+JPM,2023-12-31,efficiency_ratio,63.478,%
+JPM,2024-03-31,efficiency_ratio,54.269,%
+JPM,2024-06-30,efficiency_ratio,47.237,%
+JPM,2024-09-30,efficiency_ratio,52.902,%
+JPM,2024-12-31,efficiency_ratio,53.222,%
+JPM,2025-03-31,efficiency_ratio,52.079,%
+JPM,2025-06-30,efficiency_ratio,52.946,%
+JPM,2025-09-30,efficiency_ratio,52.299,%
+JPM,2025-12-31,efficiency_ratio,52.367,%
+JPM,2026-03-31,efficiency_ratio,53.877,%
+JPM,2026-06-30,efficiency_ratio,47.633,%
+JPM,2026-09-30,efficiency_ratio,54.403,%
+JPM,2019-12-31,liquidity_ratio,42.362,%
+JPM,2020-03-31,liquidity_ratio,45.68,%
+JPM,2020-06-30,liquidity_ratio,54.507,%
+JPM,2020-09-30,liquidity_ratio,50.903,%
+JPM,2020-12-31,liquidity_ratio,52.121,%
+JPM,2021-03-31,liquidity_ratio,57.441,%
+JPM,2021-06-30,liquidity_ratio,55.489,%
+JPM,2021-09-30,liquidity_ratio,56.403,%
+JPM,2021-12-31,liquidity_ratio,57.388,%
+JPM,2022-03-31,liquidity_ratio,55.989,%
+JPM,2022-06-30,liquidity_ratio,53.933,%
+JPM,2022-09-30,liquidity_ratio,52.413,%
+JPM,2022-12-31,liquidity_ratio,51.21,%
+JPM,2023-03-31,liquidity_ratio,48.631,%
+JPM,2023-06-30,liquidity_ratio,46.159,%
+JPM,2023-09-30,liquidity_ratio,46.091,%
+JPM,2023-12-31,liquidity_ratio,49.807,%
+JPM,2024-03-31,liquidity_ratio,46.648,%
+JPM,2024-06-30,liquidity_ratio,46.768,%
+JPM,2024-09-30,liquidity_ratio,43.968,%
+JPM,2024-12-31,liquidity_ratio,47.823,%
+JPM,2025-03-31,liquidity_ratio,43.686,%
+JPM,2025-06-30,liquidity_ratio,45.515,%
+JPM,2025-09-30,liquidity_ratio,42.668,%
+JPM,2025-12-31,liquidity_ratio,43.788,%
+JPM,2026-03-31,liquidity_ratio,42.359,%
+JPM,2026-06-30,liquidity_ratio,41.063,%
+JPM,2026-09-30,liquidity_ratio,41.284,%
+JPM,2019-12-31,loan_to_deposit,60.521,%
+JPM,2020-03-31,loan_to_deposit,54.634,%
+JPM,2020-06-30,loan_to_deposit,49.997,%
+JPM,2020-09-30,loan_to_deposit,47.243,%
+JPM,2020-12-31,loan_to_deposit,44.794,%
+JPM,2021-03-31,loan_to_deposit,41.642,%
+JPM,2021-06-30,loan_to_deposit,41.804,%
+JPM,2021-09-30,loan_to_deposit,40.554,%
+JPM,2021-12-31,loan_to_deposit,41.027,%
+JPM,2022-03-31,loan_to_deposit,39.762,%
+JPM,2022-06-30,loan_to_deposit,42.58,%
+JPM,2022-09-30,loan_to_deposit,44.344,%
+JPM,2022-12-31,loan_to_deposit,46.56,%
+JPM,2023-03-31,loan_to_deposit,45.635,%
+JPM,2023-06-30,loan_to_deposit,52.343,%
+JPM,2023-09-30,loan_to_deposit,53.201,%
+JPM,2023-12-31,loan_to_deposit,53.354,%
+JPM,2024-03-31,loan_to_deposit,52.054,%
+JPM,2024-06-30,loan_to_deposit,53.12,%
+JPM,2024-09-30,loan_to_deposit,52.879,%
+JPM,2024-12-31,loan_to_deposit,54.014,%
+JPM,2025-03-31,loan_to_deposit,52.126,%
+JPM,2025-06-30,loan_to_deposit,52.509,%
+JPM,2025-09-30,loan_to_deposit,53.749,%
+JPM,2025-12-31,loan_to_deposit,55.05,%
+JPM,2026-03-31,loan_to_deposit,53.269,%
+JPM,2026-06-30,loan_to_deposit,53.941,%
+JPM,2026-09-30,loan_to_deposit,53.839,%
+JPM,2020-03-31,nii_growth_qoq,1.927,%
+JPM,2020-06-30,nii_growth_qoq,-4.058,%
+JPM,2020-09-30,nii_growth_qoq,-6.064,%
+JPM,2020-12-31,nii_growth_qoq,1.883,%
+JPM,2021-03-31,nii_growth_qoq,-2.783,%
+JPM,2021-06-30,nii_growth_qoq,-1.148,%
+JPM,2021-09-30,nii_growth_qoq,2.661,%
+JPM,2021-12-31,nii_growth_qoq,3.983,%
+JPM,2022-03-31,nii_growth_qoq,1.993,%
+JPM,2022-06-30,nii_growth_qoq,9.054,%
+JPM,2022-09-30,nii_growth_qoq,15.799,%
+JPM,2022-12-31,nii_growth_qoq,15.264,%
+JPM,2023-03-31,nii_growth_qoq,2.57,%
+JPM,2023-06-30,nii_growth_qoq,5.157,%
+JPM,2023-09-30,nii_growth_qoq,4.348,%
+JPM,2023-12-31,nii_growth_qoq,5.83,%
+JPM,2024-03-31,nii_growth_qoq,-4.029,%
+JPM,2024-06-30,nii_growth_qoq,-1.456,%
+JPM,2024-09-30,nii_growth_qoq,2.897,%
+JPM,2024-12-31,nii_growth_qoq,-0.235,%
+JPM,2025-03-31,nii_growth_qoq,-0.33,%
+JPM,2025-06-30,nii_growth_qoq,-0.275,%
+JPM,2025-09-30,nii_growth_qoq,3.262,%
+JPM,2025-12-31,nii_growth_qoq,4.294,%
+JPM,2026-03-31,nii_growth_qoq,1.484,%
+JPM,2026-06-30,nii_growth_qoq,0.572,%
+JPM,2026-09-30,nii_growth_qoq,5.978,%
+JPM,2020-12-31,nii_growth_yoy,-6.41,%
+JPM,2021-03-31,nii_growth_yoy,-10.735,%
+JPM,2021-06-30,nii_growth_yoy,-8.027,%
+JPM,2021-09-30,nii_growth_yoy,0.515,%
+JPM,2021-12-31,nii_growth_yoy,2.587,%
+JPM,2022-03-31,nii_growth_yoy,7.627,%
+JPM,2022-06-30,nii_growth_yoy,18.735,%
+JPM,2022-09-30,nii_growth_yoy,33.93,%
+JPM,2022-12-31,nii_growth_yoy,48.46,%
+JPM,2023-03-31,nii_growth_yoy,49.301,%
+JPM,2023-06-30,nii_growth_yoy,43.965,%
+JPM,2023-09-30,nii_growth_yoy,29.729,%
+JPM,2023-12-31,nii_growth_yoy,19.112,%
+JPM,2024-03-31,nii_growth_yoy,11.448,%
+JPM,2024-06-30,nii_growth_yoy,4.44,%
+JPM,2024-09-30,nii_growth_yoy,2.988,%
+JPM,2024-12-31,nii_growth_yoy,-2.915,%
+JPM,2025-03-31,nii_growth_yoy,0.827,%
+JPM,2025-06-30,nii_growth_yoy,2.036,%
+JPM,2025-09-30,nii_growth_yoy,2.397,%
+JPM,2025-12-31,nii_growth_yoy,7.045,%
+JPM,2026-03-31,nii_growth_yoy,8.993,%
+JPM,2026-06-30,nii_growth_yoy,9.919,%
+JPM,2026-09-30,nii_growth_yoy,12.81,%
