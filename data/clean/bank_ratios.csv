@@ -1,4 +1,235 @@
 bank,period_end,metric,value,unit
+BAC,2020-03-31,cost_of_deposits,0.314,% annualized
+BAC,2020-06-30,cost_of_deposits,0.09,% annualized
+BAC,2020-09-30,cost_of_deposits,0.053,% annualized
+BAC,2020-12-31,cost_of_deposits,0.036,% annualized
+BAC,2021-03-31,cost_of_deposits,0.029,% annualized
+BAC,2021-06-30,cost_of_deposits,0.027,% annualized
+BAC,2021-09-30,cost_of_deposits,0.027,% annualized
+BAC,2021-12-31,cost_of_deposits,0.028,% annualized
+BAC,2022-03-31,cost_of_deposits,0.032,% annualized
+BAC,2022-06-30,cost_of_deposits,0.063,% annualized
+BAC,2022-09-30,cost_of_deposits,0.252,% annualized
+BAC,2022-12-31,cost_of_deposits,0.62,% annualized
+BAC,2023-03-31,cost_of_deposits,0.899,% annualized
+BAC,2023-06-30,cost_of_deposits,1.222,% annualized
+BAC,2023-09-30,cost_of_deposits,1.561,% annualized
+BAC,2023-12-31,cost_of_deposits,1.833,% annualized
+BAC,2024-03-31,cost_of_deposits,1.889,% annualized
+BAC,2024-06-30,cost_of_deposits,2.003,% annualized
+BAC,2024-09-30,cost_of_deposits,2.109,% annualized
+BAC,2024-12-31,cost_of_deposits,1.956,% annualized
+BAC,2025-03-31,cost_of_deposits,1.746,% annualized
+BAC,2025-06-30,cost_of_deposits,1.736,% annualized
+BAC,2025-09-30,cost_of_deposits,1.78,% annualized
+BAC,2025-12-31,cost_of_deposits,1.645,% annualized
+BAC,2026-03-31,cost_of_deposits,1.44,% annualized
+BAC,2026-06-30,cost_of_deposits,1.452,% annualized
+BAC,2026-09-30,cost_of_deposits,1.497,% annualized
+BAC,2024-12-31,deposit_beta_easing,0.069,ratio
+BAC,2025-03-31,deposit_beta_easing,0.257,ratio
+BAC,2025-06-30,deposit_beta_easing,0.267,ratio
+BAC,2025-09-30,deposit_beta_easing,0.214,ratio
+BAC,2025-12-31,deposit_beta_easing,0.25,ratio
+BAC,2026-03-31,deposit_beta_easing,0.333,ratio
+BAC,2026-06-30,deposit_beta_easing,0.325,ratio
+BAC,2026-09-30,deposit_beta_easing,0.305,ratio
+BAC,2022-06-30,deposit_beta_hiking,0.05,ratio
+BAC,2022-09-30,deposit_beta_hiking,0.106,ratio
+BAC,2022-12-31,deposit_beta_hiking,0.166,ratio
+BAC,2023-03-31,deposit_beta_hiking,0.196,ratio
+BAC,2023-06-30,deposit_beta_hiking,0.243,ratio
+BAC,2023-09-30,deposit_beta_hiking,0.296,ratio
+BAC,2023-12-31,deposit_beta_hiking,0.344,ratio
+BAC,2024-03-31,deposit_beta_hiking,0.354,ratio
+BAC,2024-06-30,deposit_beta_hiking,0.376,ratio
+BAC,2020-12-31,deposit_growth_yoy,25.138,%
+BAC,2021-03-31,deposit_growth_yoy,19.049,%
+BAC,2021-06-30,deposit_growth_yoy,11.083,%
+BAC,2021-09-30,deposit_growth_yoy,15.381,%
+BAC,2021-12-31,deposit_growth_yoy,14.98,%
+BAC,2022-03-31,deposit_growth_yoy,9.946,%
+BAC,2022-06-30,deposit_growth_yoy,3.939,%
+BAC,2022-09-30,deposit_growth_yoy,-1.359,%
+BAC,2022-12-31,deposit_growth_yoy,-6.496,%
+BAC,2023-03-31,deposit_growth_yoy,-7.817,%
+BAC,2023-06-30,deposit_growth_yoy,-5.399,%
+BAC,2023-09-30,deposit_growth_yoy,-2.76,%
+BAC,2023-12-31,deposit_growth_yoy,-0.337,%
+BAC,2024-03-31,deposit_growth_yoy,1.889,%
+BAC,2024-06-30,deposit_growth_yoy,1.773,%
+BAC,2024-09-30,deposit_growth_yoy,2.428,%
+BAC,2024-12-31,deposit_growth_yoy,2.164,%
+BAC,2025-03-31,deposit_growth_yoy,2.213,%
+BAC,2025-06-30,deposit_growth_yoy,5.293,%
+BAC,2025-09-30,deposit_growth_yoy,3.722,%
+BAC,2025-12-31,deposit_growth_yoy,2.71,%
+BAC,2026-03-31,deposit_growth_yoy,2.418,%
+BAC,2026-06-30,deposit_growth_yoy,0.672,%
+BAC,2026-09-30,deposit_growth_yoy,1.825,%
+BAC,2019-12-31,deposit_interest_share,32.344,%
+BAC,2020-03-31,deposit_interest_share,29.839,%
+BAC,2020-06-30,deposit_interest_share,22.045,%
+BAC,2020-09-30,deposit_interest_share,16.728,%
+BAC,2020-12-31,deposit_interest_share,13.162,%
+BAC,2021-03-31,deposit_interest_share,11.102,%
+BAC,2021-06-30,deposit_interest_share,11.092,%
+BAC,2021-09-30,deposit_interest_share,10.709,%
+BAC,2021-12-31,deposit_interest_share,12.5,%
+BAC,2022-03-31,deposit_interest_share,12.405,%
+BAC,2022-06-30,deposit_interest_share,12.643,%
+BAC,2022-09-30,deposit_interest_share,21.089,%
+BAC,2022-12-31,deposit_interest_share,28.853,%
+BAC,2023-03-31,deposit_interest_share,30.365,%
+BAC,2023-06-30,deposit_interest_share,31.793,%
+BAC,2023-09-30,deposit_interest_share,38.14,%
+BAC,2023-12-31,deposit_interest_share,40.234,%
+BAC,2024-03-31,deposit_interest_share,41.064,%
+BAC,2024-06-30,deposit_interest_share,41.703,%
+BAC,2024-09-30,deposit_interest_share,43.041,%
+BAC,2024-12-31,deposit_interest_share,44.056,%
+BAC,2025-03-31,deposit_interest_share,43.989,%
+BAC,2025-06-30,deposit_interest_share,42.969,%
+BAC,2025-09-30,deposit_interest_share,44.365,%
+BAC,2025-12-31,deposit_interest_share,44.665,%
+BAC,2026-03-31,deposit_interest_share,41.45,%
+BAC,2026-06-30,deposit_interest_share,41.334,%
+BAC,2026-09-30,deposit_interest_share,42.706,%
+BAC,2019-12-31,efficiency_ratio,59.238,%
+BAC,2020-03-31,efficiency_ratio,59.187,%
+BAC,2020-06-30,efficiency_ratio,60.064,%
+BAC,2020-09-30,efficiency_ratio,70.815,%
+BAC,2020-12-31,efficiency_ratio,69.292,%
+BAC,2021-03-31,efficiency_ratio,67.986,%
+BAC,2021-06-30,efficiency_ratio,70.088,%
+BAC,2021-09-30,efficiency_ratio,63.428,%
+BAC,2021-12-31,efficiency_ratio,66.777,%
+BAC,2022-03-31,efficiency_ratio,65.951,%
+BAC,2022-06-30,efficiency_ratio,67.318,%
+BAC,2022-09-30,efficiency_ratio,62.456,%
+BAC,2022-12-31,efficiency_ratio,63.358,%
+BAC,2023-03-31,efficiency_ratio,61.84,%
+BAC,2023-06-30,efficiency_ratio,63.65,%
+BAC,2023-09-30,efficiency_ratio,62.932,%
+BAC,2023-12-31,efficiency_ratio,67.813,%
+BAC,2024-03-31,efficiency_ratio,66.763,%
+BAC,2024-06-30,efficiency_ratio,64.267,%
+BAC,2024-09-30,efficiency_ratio,65.019,%
+BAC,2024-12-31,efficiency_ratio,57.262,%
+BAC,2025-03-31,efficiency_ratio,62.909,%
+BAC,2025-06-30,efficiency_ratio,62.613,%
+BAC,2025-09-30,efficiency_ratio,59.7,%
+BAC,2025-12-31,efficiency_ratio,61.469,%
+BAC,2026-03-31,efficiency_ratio,61.215,%
+BAC,2026-06-30,efficiency_ratio,59.025,%
+BAC,2026-09-30,efficiency_ratio,65.832,%
+BAC,2019-12-31,liquidity_ratio,43.416,%
+BAC,2020-03-31,liquidity_ratio,44.929,%
+BAC,2020-06-30,liquidity_ratio,43.565,%
+BAC,2020-09-30,liquidity_ratio,51.273,%
+BAC,2020-12-31,liquidity_ratio,58.66,%
+BAC,2021-03-31,liquidity_ratio,62.217,%
+BAC,2021-06-30,liquidity_ratio,62.313,%
+BAC,2021-09-30,liquidity_ratio,63.034,%
+BAC,2021-12-31,liquidity_ratio,64.034,%
+BAC,2022-03-31,liquidity_ratio,59.614,%
+BAC,2022-06-30,liquidity_ratio,56.57,%
+BAC,2022-09-30,liquidity_ratio,55.47,%
+BAC,2022-12-31,liquidity_ratio,56.146,%
+BAC,2023-03-31,liquidity_ratio,60.884,%
+BAC,2023-06-30,liquidity_ratio,59.646,%
+BAC,2023-09-30,liquidity_ratio,59.465,%
+BAC,2023-12-31,liquidity_ratio,62.078,%
+BAC,2024-03-31,liquidity_ratio,62.335,%
+BAC,2024-06-30,liquidity_ratio,62.251,%
+BAC,2024-09-30,liquidity_ratio,61.07,%
+BAC,2024-12-31,liquidity_ratio,60.811,%
+BAC,2025-03-31,liquidity_ratio,60.342,%
+BAC,2025-06-30,liquidity_ratio,58.924,%
+BAC,2025-09-30,liquidity_ratio,58.346,%
+BAC,2025-12-31,liquidity_ratio,56.536,%
+BAC,2026-03-31,liquidity_ratio,55.268,%
+BAC,2026-06-30,liquidity_ratio,53.532,%
+BAC,2026-09-30,liquidity_ratio,52.721,%
+BAC,2019-12-31,loan_to_deposit,68.541,%
+BAC,2020-03-31,loan_to_deposit,66.366,%
+BAC,2020-06-30,loan_to_deposit,58.123,%
+BAC,2020-09-30,loan_to_deposit,56.092,%
+BAC,2020-12-31,loan_to_deposit,51.678,%
+BAC,2021-03-31,loan_to_deposit,47.911,%
+BAC,2021-06-30,loan_to_deposit,48.133,%
+BAC,2021-09-30,loan_to_deposit,47.218,%
+BAC,2021-12-31,loan_to_deposit,47.428,%
+BAC,2022-03-31,loan_to_deposit,47.922,%
+BAC,2022-06-30,loan_to_deposit,51.945,%
+BAC,2022-09-30,loan_to_deposit,53.272,%
+BAC,2022-12-31,loan_to_deposit,54.174,%
+BAC,2023-03-31,loan_to_deposit,54.774,%
+BAC,2023-06-30,loan_to_deposit,55.999,%
+BAC,2023-09-30,loan_to_deposit,55.67,%
+BAC,2023-12-31,loan_to_deposit,54.773,%
+BAC,2024-03-31,loan_to_deposit,53.9,%
+BAC,2024-06-30,loan_to_deposit,55.315,%
+BAC,2024-09-30,loan_to_deposit,55.731,%
+BAC,2024-12-31,loan_to_deposit,55.754,%
+BAC,2025-03-31,loan_to_deposit,55.823,%
+BAC,2025-06-30,loan_to_deposit,57.022,%
+BAC,2025-09-30,loan_to_deposit,58.231,%
+BAC,2025-12-31,loan_to_deposit,58.735,%
+BAC,2026-03-31,loan_to_deposit,59.138,%
+BAC,2026-06-30,loan_to_deposit,60.126,%
+BAC,2026-09-30,loan_to_deposit,61.374,%
+BAC,2020-03-31,nii_growth_qoq,-0.082,%
+BAC,2020-06-30,nii_growth_qoq,-10.569,%
+BAC,2020-09-30,nii_growth_qoq,-6.628,%
+BAC,2020-12-31,nii_growth_qoq,1.224,%
+BAC,2021-03-31,nii_growth_qoq,-0.546,%
+BAC,2021-06-30,nii_growth_qoq,0.353,%
+BAC,2021-09-30,nii_growth_qoq,8.414,%
+BAC,2021-12-31,nii_growth_qoq,2.848,%
+BAC,2022-03-31,nii_growth_qoq,1.42,%
+BAC,2022-06-30,nii_growth_qoq,7.535,%
+BAC,2022-09-30,nii_growth_qoq,10.616,%
+BAC,2022-12-31,nii_growth_qoq,6.655,%
+BAC,2023-03-31,nii_growth_qoq,-1.587,%
+BAC,2023-06-30,nii_growth_qoq,-2.007,%
+BAC,2023-09-30,nii_growth_qoq,1.561,%
+BAC,2023-12-31,nii_growth_qoq,-3.011,%
+BAC,2024-03-31,nii_growth_qoq,0.617,%
+BAC,2024-06-30,nii_growth_qoq,-2.352,%
+BAC,2024-09-30,nii_growth_qoq,1.934,%
+BAC,2024-12-31,nii_growth_qoq,2.807,%
+BAC,2025-03-31,nii_growth_qoq,0.585,%
+BAC,2025-06-30,nii_growth_qoq,1.572,%
+BAC,2025-09-30,nii_growth_qoq,3.838,%
+BAC,2025-12-31,nii_growth_qoq,3.394,%
+BAC,2026-03-31,nii_growth_qoq,-0.032,%
+BAC,2026-06-30,nii_growth_qoq,1.601,%
+BAC,2026-09-30,nii_growth_qoq,2.826,%
+BAC,2020-12-31,nii_growth_yoy,-15.544,%
+BAC,2021-03-31,nii_growth_yoy,-15.936,%
+BAC,2021-06-30,nii_growth_yoy,-5.669,%
+BAC,2021-09-30,nii_growth_yoy,9.527,%
+BAC,2021-12-31,nii_growth_yoy,11.285,%
+BAC,2022-03-31,nii_growth_yoy,13.484,%
+BAC,2022-06-30,nii_growth_yoy,21.607,%
+BAC,2022-09-30,nii_growth_yoy,24.076,%
+BAC,2022-12-31,nii_growth_yoy,28.668,%
+BAC,2023-03-31,nii_growth_yoy,24.853,%
+BAC,2023-06-30,nii_growth_yoy,13.774,%
+BAC,2023-09-30,nii_growth_yoy,4.461,%
+BAC,2023-12-31,nii_growth_yoy,-5.006,%
+BAC,2024-03-31,nii_growth_yoy,-2.879,%
+BAC,2024-06-30,nii_growth_yoy,-3.221,%
+BAC,2024-09-30,nii_growth_yoy,-2.865,%
+BAC,2024-12-31,nii_growth_yoy,2.961,%
+BAC,2025-03-31,nii_growth_yoy,2.929,%
+BAC,2025-06-30,nii_growth_yoy,7.065,%
+BAC,2025-09-30,nii_growth_yoy,9.064,%
+BAC,2025-12-31,nii_growth_yoy,9.687,%
+BAC,2026-03-31,nii_growth_yoy,9.015,%
+BAC,2026-06-30,nii_growth_yoy,9.046,%
+BAC,2026-09-30,nii_growth_yoy,7.983,%
 JPM,2020-03-31,cost_of_deposits,0.371,% annualized
 JPM,2020-06-30,cost_of_deposits,0.074,% annualized
 JPM,2020-09-30,cost_of_deposits,0.05,% annualized
@@ -230,3 +461,563 @@ JPM,2025-12-31,nii_growth_yoy,7.045,%
 JPM,2026-03-31,nii_growth_yoy,8.993,%
 JPM,2026-06-30,nii_growth_yoy,9.919,%
 JPM,2026-09-30,nii_growth_yoy,12.81,%
+PNC,2020-03-31,cost_of_deposits,0.505,% annualized
+PNC,2020-06-30,cost_of_deposits,0.173,% annualized
+PNC,2020-09-30,cost_of_deposits,0.084,% annualized
+PNC,2020-12-31,cost_of_deposits,0.059,% annualized
+PNC,2021-03-31,cost_of_deposits,0.043,% annualized
+PNC,2021-06-30,cost_of_deposits,0.029,% annualized
+PNC,2021-09-30,cost_of_deposits,0.026,% annualized
+PNC,2021-12-31,cost_of_deposits,0.024,% annualized
+PNC,2022-03-31,cost_of_deposits,0.024,% annualized
+PNC,2022-06-30,cost_of_deposits,0.079,% annualized
+PNC,2022-09-30,cost_of_deposits,0.309,% annualized
+PNC,2022-12-31,cost_of_deposits,0.743,% annualized
+PNC,2023-03-31,cost_of_deposits,1.183,% annualized
+PNC,2023-06-30,cost_of_deposits,1.417,% annualized
+PNC,2023-09-30,cost_of_deposits,1.684,% annualized
+PNC,2023-12-31,cost_of_deposits,1.889,% annualized
+PNC,2024-03-31,cost_of_deposits,1.962,% annualized
+PNC,2024-06-30,cost_of_deposits,1.98,% annualized
+PNC,2024-09-30,cost_of_deposits,2.123,% annualized
+PNC,2024-12-31,cost_of_deposits,1.89,% annualized
+PNC,2025-03-31,cost_of_deposits,1.702,% annualized
+PNC,2025-06-30,cost_of_deposits,1.737,% annualized
+PNC,2025-09-30,cost_of_deposits,1.843,% annualized
+PNC,2025-12-31,cost_of_deposits,1.707,% annualized
+PNC,2026-03-31,cost_of_deposits,1.545,% annualized
+PNC,2026-06-30,cost_of_deposits,1.483,% annualized
+PNC,2026-09-30,cost_of_deposits,1.571,% annualized
+PNC,2024-12-31,deposit_beta_easing,0.132,ratio
+PNC,2025-03-31,deposit_beta_easing,0.278,ratio
+PNC,2025-06-30,deposit_beta_easing,0.243,ratio
+PNC,2025-09-30,deposit_beta_easing,0.132,ratio
+PNC,2025-12-31,deposit_beta_easing,0.191,ratio
+PNC,2026-03-31,deposit_beta_easing,0.258,ratio
+PNC,2026-06-30,deposit_beta_easing,0.293,ratio
+PNC,2026-09-30,deposit_beta_easing,0.246,ratio
+PNC,2022-06-30,deposit_beta_hiking,0.08,ratio
+PNC,2022-09-30,deposit_beta_hiking,0.135,ratio
+PNC,2022-12-31,deposit_beta_hiking,0.201,ratio
+PNC,2023-03-31,deposit_beta_hiking,0.261,ratio
+PNC,2023-06-30,deposit_beta_hiking,0.284,ratio
+PNC,2023-09-30,deposit_beta_hiking,0.321,ratio
+PNC,2023-12-31,deposit_beta_hiking,0.355,ratio
+PNC,2024-03-31,deposit_beta_hiking,0.369,ratio
+PNC,2024-06-30,deposit_beta_hiking,0.373,ratio
+PNC,2020-12-31,deposit_growth_yoy,26.618,%
+PNC,2021-03-31,deposit_growth_yoy,22.891,%
+PNC,2021-06-30,deposit_growth_yoy,30.892,%
+PNC,2021-09-30,deposit_growth_yoy,26.423,%
+PNC,2021-12-31,deposit_growth_yoy,25.163,%
+PNC,2022-03-31,deposit_growth_yoy,20.031,%
+PNC,2022-06-30,deposit_growth_yoy,-2.666,%
+PNC,2022-09-30,deposit_growth_yoy,-2.385,%
+PNC,2022-12-31,deposit_growth_yoy,-4.592,%
+PNC,2023-03-31,deposit_growth_yoy,-2.968,%
+PNC,2023-06-30,deposit_growth_yoy,-3.022,%
+PNC,2023-09-30,deposit_growth_yoy,-3.328,%
+PNC,2023-12-31,deposit_growth_yoy,-3.407,%
+PNC,2024-03-31,deposit_growth_yoy,-2.566,%
+PNC,2024-06-30,deposit_growth_yoy,-2.596,%
+PNC,2024-09-30,deposit_growth_yoy,0.084,%
+PNC,2024-12-31,deposit_growth_yoy,1.262,%
+PNC,2025-03-31,deposit_growth_yoy,-0.636,%
+PNC,2025-06-30,deposit_growth_yoy,2.475,%
+PNC,2025-09-30,deposit_growth_yoy,2.072,%
+PNC,2025-12-31,deposit_growth_yoy,3.311,%
+PNC,2026-03-31,deposit_growth_yoy,8.213,%
+PNC,2026-06-30,deposit_growth_yoy,5.413,%
+PNC,2026-09-30,deposit_growth_yoy,7.767,%
+PNC,2019-12-31,deposit_interest_share,55.319,%
+PNC,2020-03-31,deposit_interest_share,54.427,%
+PNC,2020-06-30,deposit_interest_share,42.988,%
+PNC,2020-09-30,deposit_interest_share,38.542,%
+PNC,2020-12-31,deposit_interest_share,34.868,%
+PNC,2021-03-31,deposit_interest_share,29.63,%
+PNC,2021-06-30,deposit_interest_share,25.0,%
+PNC,2021-09-30,deposit_interest_share,24.37,%
+PNC,2021-12-31,deposit_interest_share,23.894,%
+PNC,2022-03-31,deposit_interest_share,24.545,%
+PNC,2022-06-30,deposit_interest_share,38.261,%
+PNC,2022-09-30,deposit_interest_share,51.75,%
+PNC,2022-12-31,deposit_interest_share,56.982,%
+PNC,2023-03-31,deposit_interest_share,62.247,%
+PNC,2023-06-30,deposit_interest_share,62.901,%
+PNC,2023-09-30,deposit_interest_share,64.345,%
+PNC,2023-12-31,deposit_interest_share,64.376,%
+PNC,2024-03-31,deposit_interest_share,64.184,%
+PNC,2024-06-30,deposit_interest_share,63.809,%
+PNC,2024-09-30,deposit_interest_share,65.358,%
+PNC,2024-12-31,deposit_interest_share,67.654,%
+PNC,2025-03-31,deposit_interest_share,68.124,%
+PNC,2025-06-30,deposit_interest_share,67.956,%
+PNC,2025-09-30,deposit_interest_share,68.774,%
+PNC,2025-12-31,deposit_interest_share,70.366,%
+PNC,2026-03-31,deposit_interest_share,69.875,%
+PNC,2026-06-30,deposit_interest_share,65.017,%
+PNC,2026-09-30,deposit_interest_share,64.296,%
+PNC,2019-12-31,efficiency_ratio,67.432,%
+PNC,2020-03-31,efficiency_ratio,58.649,%
+PNC,2020-06-30,efficiency_ratio,61.703,%
+PNC,2020-09-30,efficiency_ratio,59.122,%
+PNC,2020-12-31,efficiency_ratio,64.354,%
+PNC,2021-03-31,efficiency_ratio,60.995,%
+PNC,2021-06-30,efficiency_ratio,65.352,%
+PNC,2021-09-30,efficiency_ratio,69.021,%
+PNC,2021-12-31,efficiency_ratio,73.942,%
+PNC,2022-03-31,efficiency_ratio,67.604,%
+PNC,2022-06-30,efficiency_ratio,63.409,%
+PNC,2022-09-30,efficiency_ratio,59.11,%
+PNC,2022-12-31,efficiency_ratio,60.281,%
+PNC,2023-03-31,efficiency_ratio,59.272,%
+PNC,2023-06-30,efficiency_ratio,63.707,%
+PNC,2023-09-30,efficiency_ratio,62.01,%
+PNC,2023-12-31,efficiency_ratio,75.993,%
+PNC,2024-03-31,efficiency_ratio,64.801,%
+PNC,2024-06-30,efficiency_ratio,62.04,%
+PNC,2024-09-30,efficiency_ratio,61.248,%
+PNC,2024-12-31,efficiency_ratio,62.978,%
+PNC,2025-03-31,efficiency_ratio,62.124,%
+PNC,2025-06-30,efficiency_ratio,59.76,%
+PNC,2025-09-30,efficiency_ratio,58.512,%
+PNC,2025-12-31,efficiency_ratio,59.348,%
+PNC,2026-03-31,efficiency_ratio,61.119,%
+PNC,2026-06-30,efficiency_ratio,59.607,%
+PNC,2026-09-30,efficiency_ratio,57.162,%
+PNC,2019-12-31,liquidity_ratio,39.959,%
+PNC,2020-03-31,liquidity_ratio,38.671,%
+PNC,2020-06-30,liquidity_ratio,44.817,%
+PNC,2020-09-30,liquidity_ratio,47.531,%
+PNC,2020-12-31,liquidity_ratio,49.539,%
+PNC,2021-03-31,liquidity_ratio,51.156,%
+PNC,2021-06-30,liquidity_ratio,45.865,%
+PNC,2021-09-30,liquidity_ratio,46.765,%
+PNC,2021-12-31,liquidity_ratio,47.065,%
+PNC,2022-03-31,liquidity_ratio,41.928,%
+PNC,2022-06-30,liquidity_ratio,38.501,%
+PNC,2022-09-30,liquidity_ratio,41.826,%
+PNC,2022-12-31,liquidity_ratio,39.813,%
+PNC,2023-03-31,liquidity_ratio,40.758,%
+PNC,2023-06-30,liquidity_ratio,42.132,%
+PNC,2023-09-30,liquidity_ratio,42.296,%
+PNC,2023-12-31,liquidity_ratio,43.495,%
+PNC,2024-03-31,liquidity_ratio,44.642,%
+PNC,2024-06-30,liquidity_ratio,42.731,%
+PNC,2024-09-30,liquidity_ratio,43.723,%
+PNC,2024-12-31,liquidity_ratio,43.582,%
+PNC,2025-03-31,liquidity_ratio,41.657,%
+PNC,2025-06-30,liquidity_ratio,40.484,%
+PNC,2025-09-30,liquidity_ratio,41.686,%
+PNC,2025-12-31,liquidity_ratio,40.364,%
+PNC,2026-03-31,liquidity_ratio,38.198,%
+PNC,2026-06-30,liquidity_ratio,39.63,%
+PNC,2026-09-30,liquidity_ratio,37.909,%
+PNC,2019-12-31,loan_to_deposit,83.123,%
+PNC,2020-12-31,loan_to_deposit,66.219,%
+PNC,2021-03-31,loan_to_deposit,63.192,%
+PNC,2021-06-30,loan_to_deposit,65.073,%
+PNC,2021-09-30,loan_to_deposit,64.653,%
+PNC,2021-12-31,loan_to_deposit,63.063,%
+PNC,2022-03-31,loan_to_deposit,65.406,%
+PNC,2022-06-30,loan_to_deposit,70.506,%
+PNC,2022-09-30,loan_to_deposit,71.977,%
+PNC,2022-12-31,loan_to_deposit,74.728,%
+PNC,2023-03-31,loan_to_deposit,74.737,%
+PNC,2023-06-30,loan_to_deposit,75.268,%
+PNC,2023-09-30,loan_to_deposit,75.167,%
+PNC,2023-12-31,loan_to_deposit,76.292,%
+PNC,2024-03-31,loan_to_deposit,75.132,%
+PNC,2024-06-30,loan_to_deposit,77.194,%
+PNC,2024-09-30,loan_to_deposit,75.803,%
+PNC,2024-12-31,loan_to_deposit,74.16,%
+PNC,2025-03-31,loan_to_deposit,75.393,%
+PNC,2025-06-30,loan_to_deposit,76.481,%
+PNC,2025-09-30,loan_to_deposit,75.475,%
+PNC,2025-12-31,loan_to_deposit,75.189,%
+PNC,2026-03-31,loan_to_deposit,78.865,%
+PNC,2026-06-30,loan_to_deposit,81.805,%
+PNC,2026-09-30,loan_to_deposit,81.223,%
+PNC,2020-03-31,nii_growth_qoq,0.924,%
+PNC,2020-06-30,nii_growth_qoq,0.637,%
+PNC,2020-09-30,nii_growth_qoq,-1.702,%
+PNC,2020-12-31,nii_growth_qoq,-2.415,%
+PNC,2021-03-31,nii_growth_qoq,-3.135,%
+PNC,2021-06-30,nii_growth_qoq,9.923,%
+PNC,2021-09-30,nii_growth_qoq,10.655,%
+PNC,2021-12-31,nii_growth_qoq,0.21,%
+PNC,2022-03-31,nii_growth_qoq,-2.027,%
+PNC,2022-06-30,nii_growth_qoq,8.809,%
+PNC,2022-09-30,nii_growth_qoq,13.897,%
+PNC,2022-12-31,nii_growth_qoq,6.014,%
+PNC,2023-03-31,nii_growth_qoq,-2.687,%
+PNC,2023-06-30,nii_growth_qoq,-2.092,%
+PNC,2023-09-30,nii_growth_qoq,-2.621,%
+PNC,2023-12-31,nii_growth_qoq,-0.439,%
+PNC,2024-03-31,nii_growth_qoq,-4.085,%
+PNC,2024-06-30,nii_growth_qoq,1.164,%
+PNC,2024-09-30,nii_growth_qoq,3.271,%
+PNC,2024-12-31,nii_growth_qoq,3.314,%
+PNC,2025-03-31,nii_growth_qoq,-1.334,%
+PNC,2025-06-30,nii_growth_qoq,2.273,%
+PNC,2025-09-30,nii_growth_qoq,2.616,%
+PNC,2025-12-31,nii_growth_qoq,2.275,%
+PNC,2026-03-31,nii_growth_qoq,6.165,%
+PNC,2026-06-30,nii_growth_qoq,3.686,%
+PNC,2026-09-30,nii_growth_qoq,2.411,%
+PNC,2020-12-31,nii_growth_yoy,-2.572,%
+PNC,2021-03-31,nii_growth_yoy,-6.491,%
+PNC,2021-06-30,nii_growth_yoy,2.137,%
+PNC,2021-09-30,nii_growth_yoy,14.976,%
+PNC,2021-12-31,nii_growth_yoy,18.069,%
+PNC,2022-03-31,nii_growth_yoy,19.421,%
+PNC,2022-06-30,nii_growth_yoy,18.21,%
+PNC,2022-09-30,nii_growth_yoy,21.674,%
+PNC,2022-12-31,nii_growth_yoy,28.721,%
+PNC,2023-03-31,nii_growth_yoy,27.853,%
+PNC,2023-06-30,nii_growth_yoy,15.044,%
+PNC,2023-09-30,nii_growth_yoy,-1.64,%
+PNC,2023-12-31,nii_growth_yoy,-7.628,%
+PNC,2024-03-31,nii_growth_yoy,-8.954,%
+PNC,2024-06-30,nii_growth_yoy,-5.926,%
+PNC,2024-09-30,nii_growth_yoy,-0.234,%
+PNC,2024-12-31,nii_growth_yoy,3.526,%
+PNC,2025-03-31,nii_growth_yoy,6.495,%
+PNC,2025-06-30,nii_growth_yoy,7.662,%
+PNC,2025-09-30,nii_growth_yoy,6.979,%
+PNC,2025-12-31,nii_growth_yoy,5.904,%
+PNC,2026-03-31,nii_growth_yoy,13.953,%
+PNC,2026-06-30,nii_growth_yoy,15.527,%
+PNC,2026-09-30,nii_growth_yoy,15.296,%
+TFC,2020-12-31,deposit_growth_yoy,13.847,%
+TFC,2021-12-31,deposit_growth_yoy,9.292,%
+TFC,2022-12-31,deposit_growth_yoy,-0.719,%
+TFC,2023-12-31,deposit_growth_yoy,-4.264,%
+TFC,2024-12-31,deposit_growth_yoy,-1.349,%
+TFC,2025-12-31,deposit_growth_yoy,2.528,%
+TFC,2019-12-31,deposit_interest_share,51.966,%
+TFC,2020-03-31,deposit_interest_share,54.253,%
+TFC,2020-06-30,deposit_interest_share,45.682,%
+TFC,2020-09-30,deposit_interest_share,36.782,%
+TFC,2020-12-31,deposit_interest_share,27.347,%
+TFC,2021-03-31,deposit_interest_share,22.488,%
+TFC,2021-06-30,deposit_interest_share,18.182,%
+TFC,2021-09-30,deposit_interest_share,17.098,%
+TFC,2021-12-31,deposit_interest_share,19.048,%
+TFC,2022-03-31,deposit_interest_share,18.391,%
+TFC,2022-06-30,deposit_interest_share,37.218,%
+TFC,2022-09-30,deposit_interest_share,53.045,%
+TFC,2022-12-31,deposit_interest_share,54.336,%
+TFC,2023-03-31,deposit_interest_share,58.685,%
+TFC,2023-06-30,deposit_interest_share,59.37,%
+TFC,2023-09-30,deposit_interest_share,69.019,%
+TFC,2023-12-31,deposit_interest_share,69.106,%
+TFC,2024-03-31,deposit_interest_share,69.844,%
+TFC,2024-06-30,deposit_interest_share,71.388,%
+TFC,2024-09-30,deposit_interest_share,73.236,%
+TFC,2024-12-31,deposit_interest_share,71.649,%
+TFC,2025-03-31,deposit_interest_share,69.972,%
+TFC,2025-06-30,deposit_interest_share,71.835,%
+TFC,2025-09-30,deposit_interest_share,69.063,%
+TFC,2025-12-31,deposit_interest_share,67.647,%
+TFC,2026-03-31,deposit_interest_share,67.598,%
+TFC,2026-06-30,deposit_interest_share,67.136,%
+TFC,2026-09-30,deposit_interest_share,69.582,%
+TFC,2019-12-31,efficiency_ratio,71.034,%
+TFC,2020-03-31,efficiency_ratio,61.148,%
+TFC,2020-06-30,efficiency_ratio,66.053,%
+TFC,2020-09-30,efficiency_ratio,67.391,%
+TFC,2020-12-31,efficiency_ratio,67.829,%
+TFC,2021-03-31,efficiency_ratio,65.852,%
+TFC,2021-06-30,efficiency_ratio,70.991,%
+TFC,2021-09-30,efficiency_ratio,67.792,%
+TFC,2021-12-31,efficiency_ratio,57.347,%
+TFC,2022-03-31,efficiency_ratio,68.995,%
+TFC,2022-06-30,efficiency_ratio,63.307,%
+TFC,2022-09-30,efficiency_ratio,61.792,%
+TFC,2022-12-31,efficiency_ratio,41.322,%
+TFC,2023-03-31,efficiency_ratio,57.016,%
+TFC,2023-06-30,efficiency_ratio,61.128,%
+TFC,2023-09-30,efficiency_ratio,62.847,%
+TFC,2023-12-31,efficiency_ratio,195.76,%
+TFC,2024-03-31,efficiency_ratio,61.291,%
+TFC,2024-06-30,efficiency_ratio,-183.62,%
+TFC,2024-09-30,efficiency_ratio,57.561,%
+TFC,2024-12-31,efficiency_ratio,59.98,%
+TFC,2025-03-31,efficiency_ratio,59.318,%
+TFC,2025-06-30,efficiency_ratio,59.876,%
+TFC,2025-09-30,efficiency_ratio,58.107,%
+TFC,2025-12-31,efficiency_ratio,60.427,%
+TFC,2026-03-31,efficiency_ratio,57.9,%
+TFC,2026-06-30,efficiency_ratio,58.025,%
+TFC,2026-09-30,efficiency_ratio,82.866,%
+TFC,2019-12-31,liquidity_ratio,28.02,%
+TFC,2020-12-31,liquidity_ratio,36.648,%
+TFC,2021-12-31,liquidity_ratio,41.997,%
+TFC,2022-12-31,liquidity_ratio,36.4,%
+TFC,2023-12-31,liquidity_ratio,38.322,%
+TFC,2024-12-31,liquidity_ratio,40.426,%
+TFC,2025-12-31,liquidity_ratio,37.114,%
+TFC,2019-12-31,loan_to_deposit,89.578,%
+TFC,2020-12-31,loan_to_deposit,78.654,%
+TFC,2021-12-31,loan_to_deposit,69.513,%
+TFC,2022-12-31,loan_to_deposit,78.838,%
+TFC,2023-12-31,loan_to_deposit,78.83,%
+TFC,2024-12-31,loan_to_deposit,78.454,%
+TFC,2025-12-31,loan_to_deposit,82.067,%
+TFC,2020-03-31,nii_growth_qoq,63.898,%
+TFC,2020-06-30,nii_growth_qoq,-5.534,%
+TFC,2020-09-30,nii_growth_qoq,-2.494,%
+TFC,2020-12-31,nii_growth_qoq,0.119,%
+TFC,2021-03-31,nii_growth_qoq,-2.406,%
+TFC,2021-06-30,nii_growth_qoq,-1.218,%
+TFC,2021-09-30,nii_growth_qoq,-0.37,%
+TFC,2021-12-31,nii_growth_qoq,0.186,%
+TFC,2022-03-31,nii_growth_qoq,-1.729,%
+TFC,2022-06-30,nii_growth_qoq,7.037,%
+TFC,2022-09-30,nii_growth_qoq,9.921,%
+TFC,2022-12-31,nii_growth_qoq,6.222,%
+TFC,2023-03-31,nii_growth_qoq,-2.79,%
+TFC,2023-06-30,nii_growth_qoq,-6.827,%
+TFC,2023-09-30,nii_growth_qoq,-1.887,%
+TFC,2023-12-31,nii_growth_qoq,-0.453,%
+TFC,2024-03-31,nii_growth_qoq,-4.177,%
+TFC,2024-06-30,nii_growth_qoq,4.597,%
+TFC,2024-09-30,nii_growth_qoq,2.126,%
+TFC,2024-12-31,nii_growth_qoq,-0.333,%
+TFC,2025-03-31,nii_growth_qoq,-2.312,%
+TFC,2025-06-30,nii_growth_qoq,2.281,%
+TFC,2025-09-30,nii_growth_qoq,1.171,%
+TFC,2025-12-31,nii_growth_qoq,1.956,%
+TFC,2026-03-31,nii_growth_qoq,-2.73,%
+TFC,2026-06-30,nii_growth_qoq,0.611,%
+TFC,2026-09-30,nii_growth_qoq,1.16,%
+TFC,2020-12-31,nii_growth_yoy,51.145,%
+TFC,2021-03-31,nii_growth_yoy,-10.0,%
+TFC,2021-06-30,nii_growth_yoy,-5.887,%
+TFC,2021-09-30,nii_growth_yoy,-3.837,%
+TFC,2021-12-31,nii_growth_yoy,-3.773,%
+TFC,2022-03-31,nii_growth_yoy,-3.105,%
+TFC,2022-06-30,nii_growth_yoy,4.992,%
+TFC,2022-09-30,nii_growth_yoy,15.837,%
+TFC,2022-12-31,nii_growth_yoy,22.816,%
+TFC,2023-03-31,nii_growth_yoy,21.489,%
+TFC,2023-06-30,nii_growth_yoy,5.753,%
+TFC,2023-09-30,nii_growth_yoy,-5.607,%
+TFC,2023-12-31,nii_growth_yoy,-11.538,%
+TFC,2024-03-31,nii_growth_yoy,-12.801,%
+TFC,2024-06-30,nii_growth_yoy,-2.109,%
+TFC,2024-09-30,nii_growth_yoy,1.895,%
+TFC,2024-12-31,nii_growth_yoy,2.018,%
+TFC,2025-03-31,nii_growth_yoy,4.004,%
+TFC,2025-06-30,nii_growth_yoy,1.701,%
+TFC,2025-09-30,nii_growth_yoy,0.75,%
+TFC,2025-12-31,nii_growth_yoy,3.064,%
+TFC,2026-03-31,nii_growth_yoy,2.623,%
+TFC,2026-06-30,nii_growth_yoy,0.948,%
+TFC,2026-09-30,nii_growth_yoy,0.937,%
+WFC,2020-03-31,cost_of_deposits,0.516,% annualized
+WFC,2020-06-30,cost_of_deposits,0.168,% annualized
+WFC,2020-09-30,cost_of_deposits,0.09,% annualized
+WFC,2020-12-31,cost_of_deposits,0.047,% annualized
+WFC,2021-03-31,cost_of_deposits,0.032,% annualized
+WFC,2021-06-30,cost_of_deposits,0.026,% annualized
+WFC,2021-09-30,cost_of_deposits,0.027,% annualized
+WFC,2021-12-31,cost_of_deposits,0.023,% annualized
+WFC,2022-03-31,cost_of_deposits,0.022,% annualized
+WFC,2022-06-30,cost_of_deposits,0.043,% annualized
+WFC,2022-09-30,cost_of_deposits,0.145,% annualized
+WFC,2022-12-31,cost_of_deposits,0.459,% annualized
+WFC,2023-03-31,cost_of_deposits,0.804,% annualized
+WFC,2023-06-30,cost_of_deposits,1.124,% annualized
+WFC,2023-09-30,cost_of_deposits,1.366,% annualized
+WFC,2023-12-31,cost_of_deposits,1.572,% annualized
+WFC,2024-03-31,cost_of_deposits,1.696,% annualized
+WFC,2024-06-30,cost_of_deposits,1.789,% annualized
+WFC,2024-09-30,cost_of_deposits,1.899,% annualized
+WFC,2024-12-31,cost_of_deposits,1.728,% annualized
+WFC,2025-03-31,cost_of_deposits,1.524,% annualized
+WFC,2025-06-30,cost_of_deposits,1.498,% annualized
+WFC,2025-09-30,cost_of_deposits,1.533,% annualized
+WFC,2025-12-31,cost_of_deposits,1.429,% annualized
+WFC,2026-03-31,cost_of_deposits,1.381,% annualized
+WFC,2026-06-30,cost_of_deposits,1.493,% annualized
+WFC,2026-09-30,cost_of_deposits,1.557,% annualized
+WFC,2024-12-31,deposit_beta_easing,0.091,ratio
+WFC,2025-03-31,deposit_beta_easing,0.265,ratio
+WFC,2025-06-30,deposit_beta_easing,0.291,ratio
+WFC,2025-09-30,deposit_beta_easing,0.248,ratio
+WFC,2025-12-31,deposit_beta_easing,0.251,ratio
+WFC,2026-03-31,deposit_beta_easing,0.242,ratio
+WFC,2026-06-30,deposit_beta_easing,0.175,ratio
+WFC,2026-09-30,deposit_beta_easing,0.14,ratio
+WFC,2022-06-30,deposit_beta_hiking,0.03,ratio
+WFC,2022-09-30,deposit_beta_hiking,0.058,ratio
+WFC,2022-12-31,deposit_beta_hiking,0.122,ratio
+WFC,2023-03-31,deposit_beta_hiking,0.176,ratio
+WFC,2023-06-30,deposit_beta_hiking,0.224,ratio
+WFC,2023-09-30,deposit_beta_hiking,0.259,ratio
+WFC,2023-12-31,deposit_beta_hiking,0.295,ratio
+WFC,2024-03-31,deposit_beta_hiking,0.319,ratio
+WFC,2024-06-30,deposit_beta_hiking,0.336,ratio
+WFC,2020-12-31,deposit_growth_yoy,6.181,%
+WFC,2021-03-31,deposit_growth_yoy,4.401,%
+WFC,2021-06-30,deposit_growth_yoy,2.11,%
+WFC,2021-09-30,deposit_growth_yoy,6.302,%
+WFC,2021-12-31,deposit_growth_yoy,5.561,%
+WFC,2022-03-31,deposit_growth_yoy,3.078,%
+WFC,2022-06-30,deposit_growth_yoy,-1.063,%
+WFC,2022-09-30,deposit_growth_yoy,-4.912,%
+WFC,2022-12-31,deposit_growth_yoy,-6.644,%
+WFC,2023-03-31,deposit_growth_yoy,-8.015,%
+WFC,2023-06-30,deposit_growth_yoy,-5.653,%
+WFC,2023-09-30,deposit_growth_yoy,-3.157,%
+WFC,2023-12-31,deposit_growth_yoy,-1.865,%
+WFC,2024-03-31,deposit_growth_yoy,1.506,%
+WFC,2024-06-30,deposit_growth_yoy,1.585,%
+WFC,2024-09-30,deposit_growth_yoy,-0.322,%
+WFC,2024-12-31,deposit_growth_yoy,1.004,%
+WFC,2025-03-31,deposit_growth_yoy,-1.549,%
+WFC,2025-06-30,deposit_growth_yoy,-1.844,%
+WFC,2025-09-30,deposit_growth_yoy,1.313,%
+WFC,2025-12-31,deposit_growth_yoy,3.966,%
+WFC,2026-03-31,deposit_growth_yoy,6.845,%
+WFC,2026-06-30,deposit_growth_yoy,11.986,%
+WFC,2026-09-30,deposit_growth_yoy,9.894,%
+WFC,2019-12-31,deposit_interest_share,47.144,%
+WFC,2020-03-31,deposit_interest_share,51.01,%
+WFC,2020-06-30,deposit_interest_share,30.453,%
+WFC,2020-09-30,deposit_interest_share,21.927,%
+WFC,2020-12-31,deposit_interest_share,13.64,%
+WFC,2021-03-31,deposit_interest_share,9.047,%
+WFC,2021-06-30,deposit_interest_share,10.302,%
+WFC,2021-09-30,deposit_interest_share,10.703,%
+WFC,2021-12-31,deposit_interest_share,9.895,%
+WFC,2022-03-31,deposit_interest_share,8.646,%
+WFC,2022-06-30,deposit_interest_share,11.635,%
+WFC,2022-09-30,deposit_interest_share,21.411,%
+WFC,2022-12-31,deposit_interest_share,36.583,%
+WFC,2023-03-31,deposit_interest_share,45.864,%
+WFC,2023-06-30,deposit_interest_share,49.628,%
+WFC,2023-09-30,deposit_interest_share,51.268,%
+WFC,2023-12-31,deposit_interest_share,52.93,%
+WFC,2024-03-31,deposit_interest_share,54.754,%
+WFC,2024-06-30,deposit_interest_share,56.099,%
+WFC,2024-09-30,deposit_interest_share,56.995,%
+WFC,2024-12-31,deposit_interest_share,57.511,%
+WFC,2025-03-31,deposit_interest_share,54.959,%
+WFC,2025-06-30,deposit_interest_share,52.653,%
+WFC,2025-09-30,deposit_interest_share,49.556,%
+WFC,2025-12-31,deposit_interest_share,48.593,%
+WFC,2026-03-31,deposit_interest_share,48.063,%
+WFC,2026-06-30,deposit_interest_share,50.296,%
+WFC,2026-09-30,deposit_interest_share,51.312,%
+WFC,2019-12-31,efficiency_ratio,72.19,%
+WFC,2020-03-31,efficiency_ratio,73.647,%
+WFC,2020-06-30,efficiency_ratio,79.575,%
+WFC,2020-09-30,efficiency_ratio,78.841,%
+WFC,2020-12-31,efficiency_ratio,78.131,%
+WFC,2021-03-31,efficiency_ratio,75.486,%
+WFC,2021-06-30,efficiency_ratio,65.816,%
+WFC,2021-09-30,efficiency_ratio,70.633,%
+WFC,2021-12-31,efficiency_ratio,60.961,%
+WFC,2022-03-31,efficiency_ratio,78.131,%
+WFC,2022-06-30,efficiency_ratio,75.481,%
+WFC,2022-09-30,efficiency_ratio,73.117,%
+WFC,2022-12-31,efficiency_ratio,80.793,%
+WFC,2023-03-31,efficiency_ratio,65.975,%
+WFC,2023-06-30,efficiency_ratio,63.249,%
+WFC,2023-09-30,efficiency_ratio,62.871,%
+WFC,2023-12-31,efficiency_ratio,77.088,%
+WFC,2024-03-31,efficiency_ratio,68.725,%
+WFC,2024-06-30,efficiency_ratio,64.252,%
+WFC,2024-09-30,efficiency_ratio,64.161,%
+WFC,2024-12-31,efficiency_ratio,68.211,%
+WFC,2025-03-31,efficiency_ratio,68.941,%
+WFC,2025-06-30,efficiency_ratio,64.254,%
+WFC,2025-09-30,efficiency_ratio,64.592,%
+WFC,2025-12-31,efficiency_ratio,64.466,%
+WFC,2026-03-31,efficiency_ratio,66.819,%
+WFC,2026-06-30,efficiency_ratio,60.388,%
+WFC,2026-09-30,efficiency_ratio,62.84,%
+WFC,2019-12-31,liquidity_ratio,42.237,%
+WFC,2020-03-31,liquidity_ratio,41.551,%
+WFC,2020-06-30,liquidity_ratio,46.815,%
+WFC,2020-09-30,liquidity_ratio,46.989,%
+WFC,2020-12-31,liquidity_ratio,49.186,%
+WFC,2021-03-31,liquidity_ratio,50.091,%
+WFC,2021-06-30,liquidity_ratio,50.337,%
+WFC,2021-09-30,liquidity_ratio,48.614,%
+WFC,2021-12-31,liquidity_ratio,46.105,%
+WFC,2022-03-31,liquidity_ratio,43.961,%
+WFC,2022-06-30,liquidity_ratio,40.897,%
+WFC,2022-09-30,liquidity_ratio,41.607,%
+WFC,2022-12-31,liquidity_ratio,41.172,%
+WFC,2024-12-31,liquidity_ratio,43.832,%
+WFC,2025-09-30,liquidity_ratio,43.532,%
+WFC,2025-12-31,liquidity_ratio,41.776,%
+WFC,2026-03-31,liquidity_ratio,41.358,%
+WFC,2026-06-30,liquidity_ratio,43.444,%
+WFC,2026-09-30,liquidity_ratio,41.887,%
+WFC,2019-12-31,loan_to_deposit,72.754,%
+WFC,2020-03-31,loan_to_deposit,73.361,%
+WFC,2020-06-30,loan_to_deposit,66.29,%
+WFC,2020-09-30,loan_to_deposit,66.518,%
+WFC,2020-12-31,loan_to_deposit,63.205,%
+WFC,2021-03-31,loan_to_deposit,59.951,%
+WFC,2021-06-30,loan_to_deposit,59.168,%
+WFC,2021-09-30,loan_to_deposit,58.681,%
+WFC,2021-12-31,loan_to_deposit,60.398,%
+WFC,2022-03-31,loan_to_deposit,61.552,%
+WFC,2022-06-30,loan_to_deposit,66.22,%
+WFC,2020-03-31,nii_growth_qoq,0.355,%
+WFC,2020-06-30,nii_growth_qoq,-12.553,%
+WFC,2020-09-30,nii_growth_qoq,-5.186,%
+WFC,2020-12-31,nii_growth_qoq,-0.064,%
+WFC,2021-03-31,nii_growth_qoq,-6.028,%
+WFC,2021-06-30,nii_growth_qoq,-0.091,%
+WFC,2021-09-30,nii_growth_qoq,1.239,%
+WFC,2021-12-31,nii_growth_qoq,3.962,%
+WFC,2022-03-31,nii_growth_qoq,-0.443,%
+WFC,2022-06-30,nii_growth_qoq,10.595,%
+WFC,2022-09-30,nii_growth_qoq,18.631,%
+WFC,2022-12-31,nii_growth_qoq,11.035,%
+WFC,2023-03-31,nii_growth_qoq,-0.722,%
+WFC,2023-06-30,nii_growth_qoq,-1.297,%
+WFC,2023-09-30,nii_growth_qoq,-0.441,%
+WFC,2023-12-31,nii_growth_qoq,-2.549,%
+WFC,2024-03-31,nii_growth_qoq,-4.26,%
+WFC,2024-06-30,nii_growth_qoq,-2.486,%
+WFC,2024-09-30,nii_growth_qoq,-1.954,%
+WFC,2024-12-31,nii_growth_qoq,1.249,%
+WFC,2025-03-31,nii_growth_qoq,-2.881,%
+WFC,2025-06-30,nii_growth_qoq,1.853,%
+WFC,2025-09-30,nii_growth_qoq,2.067,%
+WFC,2025-12-31,nii_growth_qoq,3.188,%
+WFC,2026-03-31,nii_growth_qoq,-1.906,%
+WFC,2026-06-30,nii_growth_qoq,1.827,%
+WFC,2026-09-30,nii_growth_qoq,1.624,%
+WFC,2020-12-31,nii_growth_yoy,-16.847,%
+WFC,2021-03-31,nii_growth_yoy,-22.136,%
+WFC,2021-06-30,nii_growth_yoy,-11.039,%
+WFC,2021-09-30,nii_growth_yoy,-5.011,%
+WFC,2021-12-31,nii_growth_yoy,-1.184,%
+WFC,2022-03-31,nii_growth_yoy,4.689,%
+WFC,2022-06-30,nii_growth_yoy,15.886,%
+WFC,2022-09-30,nii_growth_yoy,35.795,%
+WFC,2022-12-31,nii_growth_yoy,45.033,%
+WFC,2023-03-31,nii_growth_yoy,44.626,%
+WFC,2023-06-30,nii_growth_yoy,29.074,%
+WFC,2023-09-30,nii_growth_yoy,8.324,%
+WFC,2023-12-31,nii_growth_yoy,-4.928,%
+WFC,2024-03-31,nii_growth_yoy,-8.316,%
+WFC,2024-06-30,nii_growth_yoy,-9.42,%
+WFC,2024-09-30,nii_growth_yoy,-10.797,%
+WFC,2024-12-31,nii_growth_yoy,-7.321,%
+WFC,2025-03-31,nii_growth_yoy,-5.987,%
+WFC,2025-06-30,nii_growth_yoy,-1.803,%
+WFC,2025-09-30,nii_growth_yoy,2.224,%
+WFC,2025-12-31,nii_growth_yoy,4.182,%
+WFC,2026-03-31,nii_growth_yoy,5.228,%
+WFC,2026-06-30,nii_growth_yoy,5.202,%
+WFC,2026-09-30,nii_growth_yoy,4.745,%

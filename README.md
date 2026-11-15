@@ -14,12 +14,11 @@ How did JPMorgan Chase perform as rate expectations shifted, compared with its p
 |---|---|---|---|
 | **JPM** | JPMorgan Chase & Co. | 0000019617 | Anchor |
 | BAC | Bank of America Corp. | 0000070858 | Money-center peer |
-| C | Citigroup Inc. | 0000831001 | Money-center peer |
 | WFC | Wells Fargo & Company | 0000072971 | Money-center peer |
-| USB | U.S. Bancorp | 0000036104 | Regional contrast |
-| PNC | PNC Financial Services Group | 0000713676 | Regional contrast |
-| GS | Goldman Sachs Group, Inc. | 0000886982 | CIB peer |
-| MS | Morgan Stanley | 0000895421 | CIB peer |
+| PNC | PNC Financial Services Group | 0000713676 | Super-regional peer |
+| TFC | Truist Financial Corp. | 0000092230 | Super-regional peer |
+
+Truist was formed by the BB&T-SunTrust merger, which closed in December 2019, so its 2019 Q4 figures are the first full quarter-end after the merger.
 
 The list of banks lives in `pipeline/config.py`. To add or drop a bank, edit it there.
 
