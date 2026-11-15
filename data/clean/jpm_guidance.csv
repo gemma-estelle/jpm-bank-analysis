@@ -20,7 +20,8 @@ date_given,event,fiscal_year,metric,guide_number,guidance_value,change_vs_prior_
 2023-07-14,2Q23 earnings,2023,adjusted_expense,4,84.5,0.0,,,,yes,reiterated,https://www.zacks.com/amp/stock/news/2121315/jpmorgan-jpm-q2-earnings-top-on-frc-deal-nii-view-raised,
 2023-07-14,2Q23 earnings,2023,nii_ex_markets,4,87.0,3.0,,,,yes,,https://finance.yahoo.com/news/jpmorgan-jpm-q2-earnings-top-124900235.html,
 2023-10-13,3Q23 earnings,2023,adjusted_expense,5,84.0,-0.5,,,,yes,excludes FDIC special assessment,https://www.investmentnews.com/jpmorgan-reports-another-quarter-of-record-net-interest-income-244486,
-2023-10-13,3Q23 earnings,2023,nii_ex_markets,5,88.5,1.5,,,,check,source says NII of $88.5B without saying ex-Markets; confirm on JPM 3Q23 deck,https://www.investmentnews.com/jpmorgan-reports-another-quarter-of-record-net-interest-income-244486,
+2023-10-13,3Q23 earnings,2023,nii_ex_markets,5,89.0,2.0,,,,yes,confirmed on 3Q23 call,https://tipranks.com/news/the-fly/jpmorgan-says-pace-of-buybacks-likely-modest-on-capital-proposal,
+2023-10-13,3Q23 earnings,2023,total_nii,2,88.5,15.5,89.3,0.8,0.9,yes,confirmed on 3Q23 call,https://tipranks.com/news/the-fly/jpmorgan-says-pace-of-buybacks-likely-modest-on-capital-proposal,"bank_financials.csv (SEC 10-K/10-Q, reported basis)"
 2024-01-12,4Q23 earnings,2024,adjusted_expense,1,90.0,,91.1,1.1,1.2,yes,,https://www.investmentnews.com/broker-dealers/news/jpmorgan-posts-record-net-interest-income-247986,https://www.barchart.com/story/news/30456907/jpms-q4-earnings-beat-on-solid-ib-trading-nii-down-on-lower-rates
 2024-01-12,4Q23 earnings,2024,nii_ex_markets,1,88.0,,,,,yes,,https://fintool.com/app/research/companies/JPM/earnings/Q4 2023,
 2024-01-12,4Q23 earnings,2024,total_nii,1,90.0,,92.6,2.6,2.9,yes,,https://www.investmentnews.com/broker-dealers/news/jpmorgan-posts-record-net-interest-income-247986,"bank_financials.csv (SEC 10-K/10-Q, reported basis)"
@@ -42,7 +43,7 @@ date_given,event,fiscal_year,metric,guide_number,guidance_value,change_vs_prior_
 2025-05-19,Investor Day 2025,2025,rotce_target_pct,1,17.0,,20.0,3.0,17.6,yes,through-the-cycle,https://ng.investing.com/news/analyst-ratings/piper-sandler-raises-jpmorgan-stock-price-target-to-295-93CH-1928939,https://www.theasianbanker.com/updates-and-articles/jpmorgan-chase-posts-57b-profit-in-2025-plans-105b-spend-as-rate-tailwinds-fade
 2025-05-19,Investor Day 2025,2025,total_nii,2,94.5,0.5,95.4,0.9,1.0,yes,,https://www.briefing.com/story-stocks/archive/2025/5/19/jpmorgan-chase-boosts-fy25-nii-forecast-signaling-confidence-amid-economic-crosscurrents-(jpm),"bank_financials.csv (SEC 10-K/10-Q, reported basis)"
 2025-07-15,2Q25 earnings,2025,adjusted_expense,3,95.5,0.5,,,,yes,,https://www.zacks.com/stock/news/2768224/jpm%27s-q3-earnings-beat-as-ib-%26-trading-businesses-shine-nii-view,
-2025-07-15,2Q25 earnings,2025,nii_ex_markets,3,92.0,2.0,92.6,0.6,0.7,check,"""rough $92B"" prior guide quoted in 3Q25 coverage",https://pro.thestreet.com/trade-ideas/sticking-with-this-jp-morgan-price-target-after-2-billion-beat,https://fintool.com/news/jpmorgan-investor-day-nii-guidance-raised
+2025-07-15,2Q25 earnings,2025,nii_ex_markets,3,92.0,2.0,92.6,0.6,0.7,yes,confirmed on 2Q25 call,https://www.alphaspread.com/security/nyse/jpm/investor-relations/earnings-call/q2-2025,https://fintool.com/news/jpmorgan-investor-day-nii-guidance-raised
 2025-07-15,2Q25 earnings,2025,total_nii,3,95.5,1.0,95.4,-0.1,-0.1,yes,,https://www.zacks.com/stock/news/2768224/jpm%27s-q3-earnings-beat-as-ib-%26-trading-businesses-shine-nii-view,"bank_financials.csv (SEC 10-K/10-Q, reported basis)"
 2025-10-14,3Q25 earnings,2025,adjusted_expense,4,95.9,0.4,,,,yes,,https://www.zacks.com/stock/news/2768224/jpm%27s-q3-earnings-beat-as-ib-%26-trading-businesses-shine-nii-view,
 2025-10-14,3Q25 earnings,2025,nii_ex_markets,4,92.2,0.2,92.6,0.4,0.4,yes,,https://pro.thestreet.com/trade-ideas/sticking-with-this-jp-morgan-price-target-after-2-billion-beat,https://fintool.com/news/jpmorgan-investor-day-nii-guidance-raised
@@ -54,11 +55,12 @@ date_given,event,fiscal_year,metric,guide_number,guidance_value,change_vs_prior_
 2026-02-23,Company Update 2026,2026,nii_ex_markets,2,95.0,0.0,,,,yes,unchanged,https://fintool.com/news/jpmorgan-investor-day-nii-guidance-raised,
 2026-02-23,Company Update 2026,2026,rotce_target_pct,1,17.0,,,,,yes,through-the-cycle,https://stocktitan.net/sec-filings/JPM/8-k-jpmorgan-chase-co-reports-material-event-3dab6edaae1a.html,
 2026-02-23,Company Update 2026,2026,total_nii,2,104.5,1.5,,,,yes,Markets NII raised,https://fintool.com/news/jpmorgan-investor-day-nii-guidance-raised,
-2026-04-14,1Q26 earnings,2026,adjusted_expense,3,105.0,0.0,,,,check,"reported as ""maintained""",https://fn2.ai/earnings/jpm,
-2026-04-14,1Q26 earnings,2026,total_nii,3,104.5,0.0,,,,check,"reported as ""maintained""; confirm exact figures on JPM 1Q26 deck",https://fn2.ai/earnings/jpm,
+2026-04-14,1Q26 earnings,2026,adjusted_expense,3,105.0,0.0,,,,yes,maintained on 1Q26 call,https://www.marketbeat.com/instant-alerts/jpmorgan-chase-co-q1-earnings-call-highlights-2026-04-14/,
+2026-04-14,1Q26 earnings,2026,nii_ex_markets,3,95.0,0.0,,,,yes,reaffirmed on 1Q26 call,https://www.marketbeat.com/instant-alerts/jpmorgan-chase-co-q1-earnings-call-highlights-2026-04-14/,
+2026-04-14,1Q26 earnings,2026,total_nii,3,103.0,-1.5,,,,yes,lowered from $104.5B on 1Q26 call (Markets NII down),https://www.marketbeat.com/instant-alerts/jpmorgan-chase-co-q1-earnings-call-highlights-2026-04-14/,
 2026-07-14,2Q26 earnings,2026,adjusted_expense,4,107.5,2.5,,,,yes,,https://vectorshift.ai/research/companies/jpmorgan-chase-co/earnings/2026-q2-summary,
-2026-07-14,2Q26 earnings,2026,nii_ex_markets,3,96.5,1.5,,,,yes,,https://vectorshift.ai/research/companies/jpmorgan-chase-co/earnings/2026-q2-summary,
-2026-07-14,2Q26 earnings,2026,total_nii,4,105.5,1.0,,,,yes,,https://vectorshift.ai/research/companies/jpmorgan-chase-co/earnings/2026-q2-summary,
+2026-07-14,2Q26 earnings,2026,nii_ex_markets,4,96.5,1.5,,,,yes,,https://vectorshift.ai/research/companies/jpmorgan-chase-co/earnings/2026-q2-summary,
+2026-07-14,2Q26 earnings,2026,total_nii,4,105.5,2.5,,,,yes,,https://vectorshift.ai/research/companies/jpmorgan-chase-co/earnings/2026-q2-summary,
 2026-10-13,3Q26 earnings,2026,adjusted_expense,5,108.6,1.1,,,,yes,,https://www.zacks.com/stock/news/3006070/jpm-q3-earnings-lag-on-lower-fixed-income-markets-ib-offer-support,
-2026-10-13,3Q26 earnings,2026,nii_ex_markets,4,97.2,0.7,,,,yes,,https://www.zacks.com/stock/news/3006070/jpm-q3-earnings-lag-on-lower-fixed-income-markets-ib-offer-support,
+2026-10-13,3Q26 earnings,2026,nii_ex_markets,5,97.2,0.7,,,,yes,,https://www.zacks.com/stock/news/3006070/jpm-q3-earnings-lag-on-lower-fixed-income-markets-ib-offer-support,
 2026-10-13,3Q26 earnings,2026,total_nii,5,106.2,0.7,,,,yes,,https://www.zacks.com/stock/news/3006070/jpm-q3-earnings-lag-on-lower-fixed-income-markets-ib-offer-support,
