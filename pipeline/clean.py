@@ -52,6 +52,16 @@ METRICS = {
     "noninterest_expense":       ("flow", ["NoninterestExpense"]),
 }
 
+# If none of a metric's tags has a value for a quarter, add up these parts instead
+# (Truist reports total deposits only in its 10-K; its 10-Qs split them in two).
+SUM_FALLBACKS = {
+    "total_deposits": ["InterestBearingDepositLiabilities", "NoninterestBearingDepositLiabilities"],
+}
+
+# Hand-entered values for quarters a bank doesn't report in SEC summary data
+# (e.g. Wells Fargo's total loans after mid-2022). Used only where the SEC data has a gap.
+MANUAL_PATH = "data/manual/manual_financials.csv"   # bank, period_end, metric, value, source
+
 # Simple sums built from the metrics above (only when every part exists)
 DERIVED = {
     "cash_total":       ["cash_and_due_from_banks", "deposits_with_banks"],
@@ -125,17 +135,43 @@ def clean_bank(ticker: str) -> pd.DataFrame:
             for end, (val, form, filed) in series.items():
                 chosen.setdefault(end, dict(bank=ticker, period_end=end, metric=metric,
                                             value=val / 1e6, source_tag=tag, form=form, filed=filed))
+        if metric in SUM_FALLBACKS:
+            parts = []
+            for tag in SUM_FALLBACKS[metric]:
+                usd = gaap.get(tag, {}).get("units", {}).get("USD")
+                parts.append(instant_series(usd) if usd and kind == "instant" else (flow_series(usd) if usd else {}))
+            for end in set.intersection(*(set(s) for s in parts)) if parts else []:
+                if end not in chosen:
+                    chosen[end] = dict(bank=ticker, period_end=end, metric=metric,
+                                       value=sum(s[end][0] for s in parts) / 1e6,
+                                       source_tag="sum: " + " + ".join(SUM_FALLBACKS[metric]),
+                                       form=parts[0][end][1], filed=max(s[end][2] for s in parts))
         if not chosen:
             print(f"  WARNING {ticker}: no data found for {metric} (tags tried: {', '.join(tags)})")
         rows.extend(chosen.values())
 
     df = pd.DataFrame(rows)
 
+    # Manual values fill only the gaps the SEC data leaves
+    if os.path.exists(MANUAL_PATH):
+        man = pd.read_csv(MANUAL_PATH, dtype={"period_end": str})
+        man = man[man.bank == ticker]
+        have = set(zip(df.metric, df.period_end))
+        add = man[[(m, d) not in have for m, d in zip(man.metric, man.period_end)]]
+        if len(add):
+            df = pd.concat([df, pd.DataFrame(dict(bank=ticker, period_end=add.period_end, metric=add.metric,
+                                                  value=add.value.astype(float),
+                                                  source_tag="manual: " + add.source.astype(str),
+                                                  form="manual", filed=""))], ignore_index=True)
+
     # Derived totals
     wide = df.pivot_table(index="period_end", columns="metric", values="value")
     for name, parts in DERIVED.items():
         if all(p in wide for p in parts):
-            s = wide[parts].dropna().sum(axis=1)
+            cols = wide[parts].copy()
+            if name == "securities_total":   # a quarter with no HTM reported = no HTM held
+                cols["htm_securities"] = cols["htm_securities"].fillna(0)
+            s = cols.dropna().sum(axis=1)
             df = pd.concat([df, pd.DataFrame(dict(bank=ticker, period_end=s.index, metric=name,
                                                   value=s.values, source_tag="derived: " + " + ".join(parts),
                                                   form="", filed=""))])
