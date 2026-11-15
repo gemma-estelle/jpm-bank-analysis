@@ -1246,7 +1246,16 @@ WFC,2022-03-31,cash_total,201895.0,derived: cash_and_due_from_banks + deposits_w
 WFC,2022-06-30,cash_total,155140.0,derived: cash_and_due_from_banks + deposits_with_banks,,
 WFC,2022-09-30,cash_total,165455.0,derived: cash_and_due_from_banks + deposits_with_banks,,
 WFC,2022-12-31,cash_total,159157.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2023-03-31,cash_total,162436.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2023-06-30,cash_total,155333.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2023-09-30,cash_total,217896.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2023-12-31,cash_total,237219.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2024-03-31,cash_total,269647.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2024-06-30,cash_total,232023.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2024-09-30,cash_total,185546.0,derived: cash_and_due_from_banks + deposits_with_banks,,
 WFC,2024-12-31,cash_total,203361.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2025-03-31,cash_total,177565.0,derived: cash_and_due_from_banks + deposits_with_banks,,
+WFC,2025-06-30,cash_total,194561.0,derived: cash_and_due_from_banks + deposits_with_banks,,
 WFC,2025-09-30,cash_total,174325.0,derived: cash_and_due_from_banks + deposits_with_banks,,
 WFC,2025-12-31,cash_total,174210.0,derived: cash_and_due_from_banks + deposits_with_banks,,
 WFC,2026-03-31,cash_total,174784.0,derived: cash_and_due_from_banks + deposits_with_banks,,
@@ -1260,7 +1269,16 @@ WFC,2022-03-31,deposits_with_banks,174441.0,InterestBearingDepositsInBanks,10-Q,
 WFC,2022-06-30,deposits_with_banks,125424.0,InterestBearingDepositsInBanks,10-Q,2022-08-01
 WFC,2022-09-30,deposits_with_banks,137821.0,InterestBearingDepositsInBanks,10-Q,2022-10-31
 WFC,2022-12-31,deposits_with_banks,124561.0,InterestBearingDepositsInBanks,10-K,2023-02-21
+WFC,2023-03-31,deposits_with_banks,130478.0,manual: WFC 1Q24 quarterly supplement balance sheet,manual,
+WFC,2023-06-30,deposits_with_banks,123418.0,manual: WFC 1Q24 quarterly supplement balance sheet,manual,
+WFC,2023-09-30,deposits_with_banks,187081.0,manual: WFC 1Q24 quarterly supplement balance sheet,manual,
+WFC,2023-12-31,deposits_with_banks,204193.0,manual: WFC 1Q24 quarterly supplement balance sheet,manual,
+WFC,2024-03-31,deposits_with_banks,239467.0,manual: WFC 1Q24 quarterly supplement balance sheet,manual,
+WFC,2024-06-30,deposits_with_banks,199322.0,manual: WFC 3Q24 quarterly supplement balance sheet,manual,
+WFC,2024-09-30,deposits_with_banks,152016.0,manual: WFC 3Q24 quarterly supplement balance sheet,manual,
 WFC,2024-12-31,deposits_with_banks,166281.0,InterestBearingDepositsInBanks,10-K,2026-02-24
+WFC,2025-03-31,deposits_with_banks,142309.0,manual: WFC 4Q25 quarterly supplement balance sheet,manual,
+WFC,2025-06-30,deposits_with_banks,159480.0,manual: WFC 4Q25 quarterly supplement balance sheet,manual,
 WFC,2025-09-30,deposits_with_banks,139524.0,InterestBearingDepositsInBanks,10-Q,2025-10-31
 WFC,2025-12-31,deposits_with_banks,135028.0,InterestBearingDepositsInBanks,10-Q,2026-10-28
 WFC,2026-03-31,deposits_with_banks,141241.0,InterestBearingDepositsInBanks,10-Q,2026-04-29
@@ -1456,3 +1474,20 @@ WFC,2021-09-30,total_loans,862827.0,NotesReceivableGross,10-Q,2021-11-01
 WFC,2021-12-31,total_loans,895394.0,NotesReceivableGross,10-Q,2022-08-01
 WFC,2022-03-31,total_loans,911807.0,NotesReceivableGross,10-Q,2022-05-03
 WFC,2022-06-30,total_loans,943734.0,NotesReceivableGross,10-Q,2022-08-01
+WFC,2022-09-30,total_loans,945906.0,manual: WFC 2Q23 quarterly supplement p.4,manual,
+WFC,2022-12-31,total_loans,955871.0,manual: WFC 2Q23 quarterly supplement p.4,manual,
+WFC,2023-03-31,total_loans,947991.0,manual: WFC 1Q24 quarterly supplement,manual,
+WFC,2023-06-30,total_loans,947960.0,manual: WFC 1Q24 quarterly supplement,manual,
+WFC,2023-09-30,total_loans,942424.0,manual: WFC 1Q24 quarterly supplement,manual,
+WFC,2023-12-31,total_loans,936682.0,manual: WFC 1Q24 quarterly supplement,manual,
+WFC,2024-03-31,total_loans,922784.0,manual: WFC 1Q24 quarterly supplement,manual,
+WFC,2024-06-30,total_loans,917907.0,manual: WFC 3Q24 quarterly supplement,manual,
+WFC,2024-09-30,total_loans,909711.0,manual: WFC 3Q24 quarterly supplement,manual,
+WFC,2024-12-31,total_loans,912745.0,manual: WFC 4Q25 quarterly supplement,manual,
+WFC,2025-03-31,total_loans,913842.0,manual: WFC 4Q25 quarterly supplement,manual,
+WFC,2025-06-30,total_loans,924418.0,manual: WFC 4Q25 quarterly supplement,manual,
+WFC,2025-09-30,total_loans,943102.0,manual: WFC 4Q25 quarterly supplement,manual,
+WFC,2025-12-31,total_loans,986167.0,manual: WFC 4Q25 quarterly supplement,manual,
+WFC,2026-03-31,total_loans,1016787.0,manual: WFC 2Q26 quarterly supplement p.4,manual,
+WFC,2026-06-30,total_loans,1031115.0,manual: WFC 2Q26 quarterly supplement p.4,manual,
+WFC,2026-09-30,total_loans,1048113.0,manual: WFC 3Q26 Form 10-Q,manual,

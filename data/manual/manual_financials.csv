@@ -1,1 +1,27 @@
 bank,period_end,metric,value,source
+WFC,2022-09-30,total_loans,945906,WFC 2Q23 quarterly supplement p.4
+WFC,2022-12-31,total_loans,955871,WFC 2Q23 quarterly supplement p.4
+WFC,2023-03-31,total_loans,947991,WFC 1Q24 quarterly supplement
+WFC,2023-06-30,total_loans,947960,WFC 1Q24 quarterly supplement
+WFC,2023-09-30,total_loans,942424,WFC 1Q24 quarterly supplement
+WFC,2023-12-31,total_loans,936682,WFC 1Q24 quarterly supplement
+WFC,2024-03-31,total_loans,922784,WFC 1Q24 quarterly supplement
+WFC,2024-06-30,total_loans,917907,WFC 3Q24 quarterly supplement
+WFC,2024-09-30,total_loans,909711,WFC 3Q24 quarterly supplement
+WFC,2024-12-31,total_loans,912745,WFC 4Q25 quarterly supplement
+WFC,2025-03-31,total_loans,913842,WFC 4Q25 quarterly supplement
+WFC,2025-06-30,total_loans,924418,WFC 4Q25 quarterly supplement
+WFC,2025-09-30,total_loans,943102,WFC 4Q25 quarterly supplement
+WFC,2025-12-31,total_loans,986167,WFC 4Q25 quarterly supplement
+WFC,2026-03-31,total_loans,1016787,WFC 2Q26 quarterly supplement p.4
+WFC,2026-06-30,total_loans,1031115,WFC 2Q26 quarterly supplement p.4
+WFC,2026-09-30,total_loans,1048113,WFC 3Q26 Form 10-Q
+WFC,2023-03-31,deposits_with_banks,130478,WFC 1Q24 quarterly supplement balance sheet
+WFC,2023-06-30,deposits_with_banks,123418,WFC 1Q24 quarterly supplement balance sheet
+WFC,2023-09-30,deposits_with_banks,187081,WFC 1Q24 quarterly supplement balance sheet
+WFC,2023-12-31,deposits_with_banks,204193,WFC 1Q24 quarterly supplement balance sheet
+WFC,2024-03-31,deposits_with_banks,239467,WFC 1Q24 quarterly supplement balance sheet
+WFC,2024-06-30,deposits_with_banks,199322,WFC 3Q24 quarterly supplement balance sheet
+WFC,2024-09-30,deposits_with_banks,152016,WFC 3Q24 quarterly supplement balance sheet
+WFC,2025-03-31,deposits_with_banks,142309,WFC 4Q25 quarterly supplement balance sheet
+WFC,2025-06-30,deposits_with_banks,159480,WFC 4Q25 quarterly supplement balance sheet
