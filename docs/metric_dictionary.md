@@ -6,7 +6,7 @@ The code that does the math is in `pipeline/metrics.py`. **If you change a formu
 **Files**
 - `data/clean/bank_financials.csv`: base metrics from SEC filings (`clean.py`)
 - `data/clean/bank_ratios.csv`: the ratios below (`metrics.py`)
-- `data/clean/fed_funds_quarterly.csv`: Fed funds rate, used for deposit beta (`pull_rates.py`)
+- `data/clean/rates.csv`: Fed funds, 2-year Treasury and rate-cycle phase by quarter (`fetch_fred.py`)
 
 ---
 

@@ -1,6 +1,6 @@
 """Calculate the shared ratios from bank_financials.csv.
 
-Usage (run from the repo root, after clean.py; pull_rates.py too for deposit beta):
+Usage (run from the repo root, after clean.py; fetch_fred.py too for deposit beta):
     python pipeline/metrics.py
 
 Output: data/clean/bank_ratios.csv
@@ -38,7 +38,8 @@ def beta(cost: pd.Series, ff: pd.Series, base: str, end: str | None = None) -> p
     return out[d_ff.abs() >= MIN_RATE_MOVE]
 
 
-def bank_ratios(w: pd.DataFrame, ff: pd.Series | None) -> dict:
+def bank_ratios(w: pd.DataFrame, ff: pd.Series | None,
+                hiking_base: str = HIKING_BASE, easing_base: str = EASING_BASE) -> dict:
     """w: one bank, index = period_end, columns = metrics (USD millions)."""
     r = {}
     revenue = w["net_interest_income"] + w["noninterest_income"]
@@ -54,24 +55,28 @@ def bank_ratios(w: pd.DataFrame, ff: pd.Series | None) -> dict:
 
     if ff is not None:
         cost = r["cost_of_deposits"][0]
-        r["deposit_beta_hiking"] = (beta(cost, ff, HIKING_BASE, EASING_BASE), "ratio")
-        r["deposit_beta_easing"] = (beta(cost, ff, EASING_BASE), "ratio")
+        r["deposit_beta_hiking"] = (beta(cost, ff, hiking_base, easing_base), "ratio")
+        r["deposit_beta_easing"] = (beta(cost, ff, easing_base), "ratio")
     return r
 
 
 def main():
     fin = pd.read_csv(os.path.join(CLEAN_DIR, "bank_financials.csv"))
-    ff_path = os.path.join(CLEAN_DIR, "fed_funds_quarterly.csv")
-    ff = None
-    if os.path.exists(ff_path):
-        ff = pd.read_csv(ff_path).set_index("period_end")["fed_funds_pct"]
+    rates_path = os.path.join(CLEAN_DIR, "rates.csv")
+    ff, hiking_base, easing_base = None, HIKING_BASE, EASING_BASE
+    if os.path.exists(rates_path):
+        rates = pd.read_csv(rates_path)
+        ff = rates.set_index("period_end")["fed_funds"]
+        if "phase" in rates:  # beta measured from the last near_zero / last hold quarter
+            hiking_base = rates.loc[rates.phase == "near_zero", "period_end"].max()
+            easing_base = rates.loc[rates.phase == "hold", "period_end"].max()
     else:
-        print("Note: no fed_funds_quarterly.csv yet, so deposit beta is skipped. Run pipeline/pull_rates.py.")
+        print("Note: no data/clean/rates.csv yet, so deposit beta is skipped. Run pipeline/fetch_fred.py.")
 
     rows = []
     for bank, g in fin.groupby("bank"):
         w = g.pivot_table(index="period_end", columns="metric", values="value").sort_index()
-        for metric, (series, unit) in bank_ratios(w, ff).items():
+        for metric, (series, unit) in bank_ratios(w, ff, hiking_base, easing_base).items():
             for period, val in series.dropna().items():
                 rows.append(dict(bank=bank, period_end=period, metric=metric, value=round(val, 3), unit=unit))
 

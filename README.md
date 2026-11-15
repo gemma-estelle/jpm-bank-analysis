@@ -67,7 +67,7 @@ python pipeline/pull_sec.py --all            # every bank in config
 python pipeline/clean.py --ticker JPM        # or --all
 
 # 5. Fed funds rate (for deposit beta) + ratios
-python pipeline/pull_rates.py
+python pipeline/fetch_fred.py               # needs FRED_API_KEY=... in a .env file (free key: fred.stlouisfed.org)
 python pipeline/metrics.py                   # -> data/clean/bank_ratios.csv
 ```
 

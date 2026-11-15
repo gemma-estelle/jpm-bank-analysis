@@ -21,23 +21,6 @@ BAC,2025-12-31,cost_of_deposits,1.645,% annualized
 BAC,2026-03-31,cost_of_deposits,1.44,% annualized
 BAC,2026-06-30,cost_of_deposits,1.452,% annualized
 BAC,2026-09-30,cost_of_deposits,1.497,% annualized
-BAC,2024-12-31,deposit_beta_easing,0.069,ratio
-BAC,2025-03-31,deposit_beta_easing,0.257,ratio
-BAC,2025-06-30,deposit_beta_easing,0.267,ratio
-BAC,2025-09-30,deposit_beta_easing,0.214,ratio
-BAC,2025-12-31,deposit_beta_easing,0.25,ratio
-BAC,2026-03-31,deposit_beta_easing,0.333,ratio
-BAC,2026-06-30,deposit_beta_easing,0.325,ratio
-BAC,2026-09-30,deposit_beta_easing,0.305,ratio
-BAC,2022-06-30,deposit_beta_hiking,0.05,ratio
-BAC,2022-09-30,deposit_beta_hiking,0.106,ratio
-BAC,2022-12-31,deposit_beta_hiking,0.166,ratio
-BAC,2023-03-31,deposit_beta_hiking,0.196,ratio
-BAC,2023-06-30,deposit_beta_hiking,0.243,ratio
-BAC,2023-09-30,deposit_beta_hiking,0.296,ratio
-BAC,2023-12-31,deposit_beta_hiking,0.344,ratio
-BAC,2024-03-31,deposit_beta_hiking,0.354,ratio
-BAC,2024-06-30,deposit_beta_hiking,0.376,ratio
 BAC,2022-03-31,deposit_growth_yoy,9.946,%
 BAC,2022-06-30,deposit_growth_yoy,3.939,%
 BAC,2022-09-30,deposit_growth_yoy,-1.359,%
@@ -212,23 +195,6 @@ JPM,2025-12-31,cost_of_deposits,1.723,% annualized
 JPM,2026-03-31,cost_of_deposits,1.572,% annualized
 JPM,2026-06-30,cost_of_deposits,1.597,% annualized
 JPM,2026-09-30,cost_of_deposits,1.66,% annualized
-JPM,2024-12-31,deposit_beta_easing,0.112,ratio
-JPM,2025-03-31,deposit_beta_easing,0.252,ratio
-JPM,2025-06-30,deposit_beta_easing,0.256,ratio
-JPM,2025-09-30,deposit_beta_easing,0.23,ratio
-JPM,2025-12-31,deposit_beta_easing,0.235,ratio
-JPM,2026-03-31,deposit_beta_easing,0.289,ratio
-JPM,2026-06-30,deposit_beta_easing,0.272,ratio
-JPM,2026-09-30,deposit_beta_easing,0.241,ratio
-JPM,2022-06-30,deposit_beta_hiking,0.177,ratio
-JPM,2022-09-30,deposit_beta_hiking,0.236,ratio
-JPM,2022-12-31,deposit_beta_hiking,0.27,ratio
-JPM,2023-03-31,deposit_beta_hiking,0.287,ratio
-JPM,2023-06-30,deposit_beta_hiking,0.323,ratio
-JPM,2023-09-30,deposit_beta_hiking,0.345,ratio
-JPM,2023-12-31,deposit_beta_hiking,0.378,ratio
-JPM,2024-03-31,deposit_beta_hiking,0.382,ratio
-JPM,2024-06-30,deposit_beta_hiking,0.388,ratio
 JPM,2022-03-31,deposit_growth_yoy,12.427,%
 JPM,2022-06-30,deposit_growth_yoy,7.215,%
 JPM,2022-09-30,deposit_growth_yoy,0.261,%
@@ -403,23 +369,6 @@ PNC,2025-12-31,cost_of_deposits,1.707,% annualized
 PNC,2026-03-31,cost_of_deposits,1.545,% annualized
 PNC,2026-06-30,cost_of_deposits,1.483,% annualized
 PNC,2026-09-30,cost_of_deposits,1.571,% annualized
-PNC,2024-12-31,deposit_beta_easing,0.132,ratio
-PNC,2025-03-31,deposit_beta_easing,0.278,ratio
-PNC,2025-06-30,deposit_beta_easing,0.243,ratio
-PNC,2025-09-30,deposit_beta_easing,0.132,ratio
-PNC,2025-12-31,deposit_beta_easing,0.191,ratio
-PNC,2026-03-31,deposit_beta_easing,0.258,ratio
-PNC,2026-06-30,deposit_beta_easing,0.293,ratio
-PNC,2026-09-30,deposit_beta_easing,0.246,ratio
-PNC,2022-06-30,deposit_beta_hiking,0.08,ratio
-PNC,2022-09-30,deposit_beta_hiking,0.135,ratio
-PNC,2022-12-31,deposit_beta_hiking,0.201,ratio
-PNC,2023-03-31,deposit_beta_hiking,0.261,ratio
-PNC,2023-06-30,deposit_beta_hiking,0.284,ratio
-PNC,2023-09-30,deposit_beta_hiking,0.321,ratio
-PNC,2023-12-31,deposit_beta_hiking,0.355,ratio
-PNC,2024-03-31,deposit_beta_hiking,0.369,ratio
-PNC,2024-06-30,deposit_beta_hiking,0.373,ratio
 PNC,2022-03-31,deposit_growth_yoy,20.031,%
 PNC,2022-06-30,deposit_growth_yoy,-2.666,%
 PNC,2022-09-30,deposit_growth_yoy,-2.385,%
@@ -695,23 +644,6 @@ WFC,2025-12-31,cost_of_deposits,1.429,% annualized
 WFC,2026-03-31,cost_of_deposits,1.381,% annualized
 WFC,2026-06-30,cost_of_deposits,1.493,% annualized
 WFC,2026-09-30,cost_of_deposits,1.557,% annualized
-WFC,2024-12-31,deposit_beta_easing,0.091,ratio
-WFC,2025-03-31,deposit_beta_easing,0.265,ratio
-WFC,2025-06-30,deposit_beta_easing,0.291,ratio
-WFC,2025-09-30,deposit_beta_easing,0.248,ratio
-WFC,2025-12-31,deposit_beta_easing,0.251,ratio
-WFC,2026-03-31,deposit_beta_easing,0.242,ratio
-WFC,2026-06-30,deposit_beta_easing,0.175,ratio
-WFC,2026-09-30,deposit_beta_easing,0.14,ratio
-WFC,2022-06-30,deposit_beta_hiking,0.03,ratio
-WFC,2022-09-30,deposit_beta_hiking,0.058,ratio
-WFC,2022-12-31,deposit_beta_hiking,0.122,ratio
-WFC,2023-03-31,deposit_beta_hiking,0.176,ratio
-WFC,2023-06-30,deposit_beta_hiking,0.224,ratio
-WFC,2023-09-30,deposit_beta_hiking,0.259,ratio
-WFC,2023-12-31,deposit_beta_hiking,0.295,ratio
-WFC,2024-03-31,deposit_beta_hiking,0.319,ratio
-WFC,2024-06-30,deposit_beta_hiking,0.336,ratio
 WFC,2022-03-31,deposit_growth_yoy,3.078,%
 WFC,2022-06-30,deposit_growth_yoy,-1.063,%
 WFC,2022-09-30,deposit_growth_yoy,-4.912,%
