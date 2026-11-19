@@ -276,10 +276,12 @@ def run(params: dict) -> dict:
     split = [r for r in rows if r.get("gap_rate_bn") is not None and r["january_guide"]]
     chart = None
     if split:
+        for r in split:  # one waterfall per year
+            _waterfall(r, OUT_DIR / f"waterfall_{r['fiscal_year']}.png")
         year = params.get("chart_year")
         target = next((r for r in split if r["fiscal_year"] == year), None) \
             or max(split, key=lambda r: abs(r["gap_bn"]))
-        chart = _waterfall(target, OUT_DIR / f"waterfall_{target['fiscal_year']}.png")
+        chart = str(OUT_DIR / f"waterfall_{target['fiscal_year']}.png")
     return {"table": rows, "chart": chart,
             "takeaways": _takeaways([r for r in rows if r.get("gap_bn") is not None])}
 
