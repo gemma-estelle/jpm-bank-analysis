@@ -1,39 +1,174 @@
-"""Model 4: Liquidity forecast. Owner: Sasha (Team B: Commercial / CIB).
+"""Starting point for liquidity forecast model"""
 
-Question: where are deposits and liquidity heading over the next 4 quarters if rates are
-flat, cut, or hiked?
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-STARTER: run() already returns each bank's latest liquidity and loan-to-deposit ratios.
-TODO (Sasha): project deposits and deposit costs per scenario using the easing betas from
-Model 3 (deposit_pricing) and recent deposit growth, recompute the ratios, chart the paths,
-and write 3 takeaways.
-"""
-from pipeline.load import ALL_BANKS, load_ratios
+import numpy as np  
+import pandas as pd
+import matplotlib.pyplot as plt 
 
-SPEC = {
-    "name": "liquidity_forecast",
-    "description": "Projects each bank's deposits, liquidity ratio and loan-to-deposit ratio "
-                   "over the next 4 quarters under different Fed funds scenarios.",
-    "params": {
-        "banks": "list of tickers; default all 5",
-        "scenarios": "dict of name -> Fed funds change over 4 quarters in percentage points; "
-                     "default {'flat': 0, 'cut': -1.0, 'hike': 0.5}",
-        "quarters": "how many quarters ahead; default 4",
-    },
-    "returns": "table of projected ratios per bank, scenario and quarter, a chart path, 3 takeaways",
-}
+from pipeline.load import load_financials, load_ratios, load_rates
 
-DEFAULT_SCENARIOS = {"flat": 0.0, "cut": -1.0, "hike": 0.5}
+OUTPUTS = Path(__file__).resolve().parents[2] / "outputs"
+
+def get_starting_point(bank):
+    fin = load_financials(bank)
+    ratios = load_ratios(bank)
+    rates = load_rates()
+
+    last = fin.index[-1]
+    dep_growth = fin["total_deposits"].pct_change().tail(4).mean()
+    loan_growth = fin["total_loans"].pct_change().tail(4).mean()
+
+    # how deposit growth has reacted to rate moves, 2021-2026
+    growth_hist = fin["total_deposits"].pct_change()
+    rate_moves = rates["d_fed_funds"].reindex(growth_hist.index)
+    both = growth_hist.notna() & rate_moves.notna()
+    dep_sensitivity, _ = np.polyfit(rate_moves[both], growth_hist[both], 1)
+
+    return {
+        "bank": bank,
+        "period_end": last,
+        "deposits": fin.loc[last, "total_deposits"],
+        "loans": fin.loc[last, "total_loans"],
+        "liquid": fin.loc[last, "cash_total"] + fin.loc[last, "securities_total"],
+        "cost_of_deposits": ratios.loc[last, "cost_of_deposits"],
+        "beta_easing": ratios["deposit_beta_easing"].dropna().iloc[-1],
+        "beta_hiking": ratios["deposit_beta_hiking"].dropna().iloc[-1],
+        "dep_growth": dep_growth,
+        "loan_growth": loan_growth,
+        "fed_funds": rates.loc[last, "fed_funds"],
+        "dep_sensitivity": dep_sensitivity,  # NEW (edit 3)
+    }
 
 
-def run(params: dict) -> dict:
-    banks = params.get("banks", ALL_BANKS)
-    r = load_ratios(banks)
-    if len(banks) == 1:
-        r = r.assign(bank=banks[0]).set_index("bank", append=True).swaplevel()
-    latest = r.groupby(level="bank").tail(1)
-    rows = [{"bank": b, "period_end": d,
-             "liquidity_ratio": round(float(x.liquidity_ratio), 1),
-             "loan_to_deposit": round(float(x.loan_to_deposit), 1)}
-            for (b, d), x in latest.iterrows()]
-    return {"table": rows, "chart": None, "takeaways": []}  # TODO: scenarios, chart, takeaways
+# The rate scenarios
+def build_rate_path(scenario, start_ff, n_quarters=4):
+    """Fed funds level for each future quarter. Moves 25bp per quarter."""
+    moves = {"flat": 0.0, "cut": -0.25, "hike": 0.25}
+    step = moves[scenario]
+
+    path = []
+    level = start_ff
+    for q in range(n_quarters):
+        level = level + step
+        path.append(round(level, 4))
+    return path
+
+
+# The projection loop
+def project(start, rate_path):
+    """Roll the balance sheet forward one quarter at a time."""
+    deposits = start["deposits"]
+    loans = start["loans"]
+    liquid = start["liquid"]
+    cost = start["cost_of_deposits"]
+    prev_ff = start["fed_funds"]
+
+    first = pd.Period(start["period_end"], freq="Q") + 1
+    quarters = pd.period_range(first, periods=len(rate_path), freq="Q")
+
+    rows = []
+    for quarter, ff in zip(quarters, rate_path):
+        change = ff - prev_ff
+        beta = start["beta_easing"] if change < 0 else start["beta_hiking"]
+        cost = max(cost + beta * change, 0)
+
+        dep_growth = start["dep_growth"] + start["dep_sensitivity"] * change  # NEW (edit 4)
+        new_deposits = deposits * (1 + dep_growth)                            # NEW (edit 4)
+        new_loans = loans * (1 + start["loan_growth"])
+        liquid = liquid + (new_deposits - deposits) - (new_loans - loans)
+        deposits, loans = new_deposits, new_loans
+
+        rows.append({
+            "quarter": str(quarter),
+            "fed_funds": ff,
+            "cost_of_deposits": round(cost, 3),
+            "deposits": round(deposits),
+            "loans": round(loans),
+            "liquid": round(liquid),
+            "loan_to_deposit": round(loans / deposits * 100, 1),
+            "liquidity_ratio": round(liquid / deposits * 100, 1),
+        })
+        prev_ff = ff
+
+    return pd.DataFrame(rows).set_index("quarter")
+
+# The chart 
+def make_chart(bank, results):
+    """Plot the last 8 quarters of actuals, then each scenario's forecaset."""
+    history = load_ratios(bank) ["liquidity_ratio"].tail(8)
+    history.index = pd.PeriodIndex(history.index, freq="Q").astype(str)
+
+    fig, ax = plt.subplots(figsize=(9, 5))
+    ax.plot(history.index, history.values, color="black", marker="o", label="Actual")
+
+    colors = {"flat": "gray", "cut": "tab:green", "hike": "red"}
+    for scenario, table in results.items():
+        # start each line at the last actual point so the lines connect
+        x = [history.index[-1]] + list(table.index)
+        y = [history.values[-1]] + list(table["liquidity_ratio"])
+        ax.plot(x, y, color=colors[scenario], linestyle="--", marker="o", label=scenario.title())
+
+    ax.axvline(history.index[-1], color="lightgray", linewidth=1)
+    ax.set_title(f"{bank}: liquidity ratio, actual and 4-quarter forecast")
+    ax.set_ylabel("(Cash + securities) / deposits, %")
+    ax.tick_params(axis="x", rotation=45)
+    ax.legend()
+    fig.tight_layout()
+
+    path = OUTPUTS / f"liquidity_forecast_{bank}.png"
+    fig.savefig(path, dpi=150)
+    plt.close(fig)
+    return path
+
+
+# Shared entry point
+def run(params=None):
+    """Run every bank and scenario. Returns {"table", "chart", "takeaways"}."""
+    params = params or {}
+    banks = params.get("banks", ["JPM", "BAC", "WFC", "PNC", "TFC"])
+    scenarios = params.get("scenarios", ["flat", "cut", "hike"])
+    n_quarters = params.get("n_quarters", 4)
+
+    tables = []
+    charts = []
+    takeaways = []
+
+    for bank in banks: 
+        start = get_starting_point(bank)
+        results = {}
+        for scenario in scenarios:
+            path = build_rate_path(scenario, start["fed_funds"], n_quarters)
+            table = project(start, path)
+            results[scenario] = table
+
+            labeled = table.copy()
+            labeled.insert(0, "scenario", scenario)
+            labeled.insert(0, "bank", bank)
+            tables.append(labeled)
+
+        charts.append(make_chart(bank, results))
+        today = round(start["liquid"] / start["deposits"] * 100, 1)
+        ends = {s: results[s]["liquidity_ratio"].iloc[-1] for s in scenarios}
+        ending = ", ".join(f"{s} {v}%" for s, v in ends.items())
+        takeaways.append(f"{bank}: liquidity ratio {today}% today; in 4 quarters: {ending}")
+
+    full_table = pd.concat(tables)
+    full_table.to_csv(OUTPUTS / "liquidity_forecast.csv")
+
+    return {"table": full_table, "chart": charts, "takeaways": takeaways}
+
+
+if __name__ == "__main__":
+    pd.set_option("display.width", 200)
+    pd.set_option("display.max_columns", None)
+    output = run()
+
+    last_quarter = output["table"].index[-1]
+    print(output["table"].loc[last_quarter])
+    print()
+    for line in output["takeaways"]:
+        print(line)
+    print("\nCharts:", *output["chart"], sep="\n  ")
