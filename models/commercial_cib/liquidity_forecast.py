@@ -4,13 +4,21 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-import numpy as np  
+import numpy as np
 import pandas as pd
-import matplotlib.pyplot as plt 
+import matplotlib.pyplot as plt
 
 from pipeline.load import load_financials, load_ratios, load_rates
 
 OUTPUTS = Path(__file__).resolve().parents[2] / "outputs"
+
+
+def get_model3_betas(bank):
+    """Hiking and cutting betas from Model 3 (deposit pricing)."""
+    summary = pd.read_csv(OUTPUTS / "deposit_pricing" / "summary.csv")
+    rows = summary[summary["bank"] == bank].set_index("phase")
+    return rows.loc["hiking", "cumulative_beta"], rows.loc["cutting", "cumulative_beta"]
+
 
 def get_starting_point(bank):
     fin = load_financials(bank)
@@ -27,6 +35,9 @@ def get_starting_point(bank):
     both = growth_hist.notna() & rate_moves.notna()
     dep_sensitivity, _ = np.polyfit(rate_moves[both], growth_hist[both], 1)
 
+    # deposit betas come from Model 3 so both decks use the same numbers
+    beta_hiking, beta_easing = get_model3_betas(bank)
+
     return {
         "bank": bank,
         "period_end": last,
@@ -34,12 +45,12 @@ def get_starting_point(bank):
         "loans": fin.loc[last, "total_loans"],
         "liquid": fin.loc[last, "cash_total"] + fin.loc[last, "securities_total"],
         "cost_of_deposits": ratios.loc[last, "cost_of_deposits"],
-        "beta_easing": ratios["deposit_beta_easing"].dropna().iloc[-1],
-        "beta_hiking": ratios["deposit_beta_hiking"].dropna().iloc[-1],
+        "beta_easing": beta_easing,
+        "beta_hiking": beta_hiking,
         "dep_growth": dep_growth,
         "loan_growth": loan_growth,
         "fed_funds": rates.loc[last, "fed_funds"],
-        "dep_sensitivity": dep_sensitivity,  # NEW (edit 3)
+        "dep_sensitivity": dep_sensitivity,
     }
 
 
@@ -75,8 +86,8 @@ def project(start, rate_path):
         beta = start["beta_easing"] if change < 0 else start["beta_hiking"]
         cost = max(cost + beta * change, 0)
 
-        dep_growth = start["dep_growth"] + start["dep_sensitivity"] * change  # NEW (edit 4)
-        new_deposits = deposits * (1 + dep_growth)                            # NEW (edit 4)
+        dep_growth = start["dep_growth"] + start["dep_sensitivity"] * change
+        new_deposits = deposits * (1 + dep_growth)
         new_loans = loans * (1 + start["loan_growth"])
         liquid = liquid + (new_deposits - deposits) - (new_loans - loans)
         deposits, loans = new_deposits, new_loans
@@ -95,10 +106,11 @@ def project(start, rate_path):
 
     return pd.DataFrame(rows).set_index("quarter")
 
-# The chart 
+
+# The chart
 def make_chart(bank, results):
-    """Plot the last 8 quarters of actuals, then each scenario's forecaset."""
-    history = load_ratios(bank) ["liquidity_ratio"].tail(8)
+    """Plot the last 8 quarters of actuals, then each scenario's forecast."""
+    history = load_ratios(bank)["liquidity_ratio"].tail(8)
     history.index = pd.PeriodIndex(history.index, freq="Q").astype(str)
 
     fig, ax = plt.subplots(figsize=(9, 5))
@@ -136,7 +148,7 @@ def run(params=None):
     charts = []
     takeaways = []
 
-    for bank in banks: 
+    for bank in banks:
         start = get_starting_point(bank)
         results = {}
         for scenario in scenarios:
